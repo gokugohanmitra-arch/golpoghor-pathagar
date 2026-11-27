@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>দশমোঽধ্যায়ঃ। — দেবীপুরাণম্ | গল্পঘর পাঠাগার</title>
+<meta name="description" content="দেবীপুরাণম্ — মূল সংস্কৃত শ্লোক ও শুদ্ধ বঙ্গানুবাদ, গল্পঘর পাঠাগারে অনলাইনে পড়ুন।">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Noto+Serif+Bengali:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+    :root {
+      --ink: #1a1614;
+      --muted: #574e47;
+      --paper: #fffdf9;
+      --border: #d6cbb9;
+      --accent: #8b1e24;
+      --accent-soft: #fdf2f2;
+      --base-size: 15px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #e7e2d8;
+      color: var(--ink);
+      font-family: 'Noto Serif Bengali', Georgia, serif;
+      font-size: var(--base-size);
+      line-height: 1.78;
+    }
+
+    /* Top Control Toolbar (Hidden in Print / PDF) */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #1f1b18;
+      color: #fff;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+      font-family: 'Hind Siliguri', sans-serif;
+    }
+
+    .toolbar-brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .toolbar-brand strong {
+      font-size: 16px;
+      color: #fcd34d;
+    }
+
+    .toolbar-brand span {
+      font-size: 12px;
+      color: #d6d3d1;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: 'Hind Siliguri', sans-serif;
+      border: 1px solid #44403c;
+      background: #292524;
+      color: #fafaf9;
+      padding: 7px 13px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    a.btn { text-decoration: none; display: inline-block; }
+    .btn:hover {
+      background: #44403c;
+    }
+
+    .btn-primary {
+      background: #b91c1c;
+      border-color: #dc2626;
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #991b1b;
+    }
+
+    .btn-active {
+      background: #d97706;
+      border-color: #f59e0b;
+      color: #1c1917;
+    }
+
+    /* Main Book Sheet Container */
+    .book-container {
+      max-width: 210mm;
+      margin: 24px auto 48px;
+      padding: 0 12px;
+    }
+
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+      padding: 20mm 18mm;
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    /* Decorative Classic Bengali Book Title Page */
+    .title-page {
+      min-height: 255mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+      border: 4px double var(--accent);
+      padding: 24mm 16mm;
+      background: radial-gradient(circle at center, #fffef9 60%, #faf3e5 100%);
+    }
+
+    .title-ornament {
+      color: var(--accent);
+      font-size: 20px;
+      letter-spacing: 6px;
+      margin-bottom: 8px;
+    }
+
+    .main-title {
+      font-size: 46px;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 10px 0 8px;
+      line-height: 1.25;
+    }
+
+    .sub-author {
+      font-size: 22px;
+      font-weight: 600;
+      color: #292524;
+      margin: 6px 0;
+    }
+
+    .edition-pill {
+      display: inline-block;
+      margin: 14px auto;
+      padding: 5px 22px;
+      border-top: 1.5px solid var(--accent);
+      border-bottom: 1.5px solid var(--accent);
+      font-size: 17px;
+      font-weight: 600;
+      color: #44403c;
+    }
+
+    .editor-block {
+      margin: 26px 0;
+      font-size: 18px;
+      line-height: 1.9;
+    }
+
+    .editor-name {
+      font-size: 24px;
+      font-weight: 700;
+      color: #1c1917;
+    }
+
+    .publisher-block {
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+      font-size: 15px;
+      color: #44403c;
+      line-height: 1.85;
+    }
+
+    /* Section Headings */
+    .section-heading {
+      text-align: center;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 0 0 18px;
+      padding-bottom: 8px;
+      border-bottom: 2px double var(--border);
+    }
+
+    .chapter-banner {
+      text-align: center;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    .chapter-banner .book-name {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 0;
+    }
+
+    .chapter-banner .chapter-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: #292524;
+      margin: 4px 0 0;
+    }
+
+    .running-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      border-bottom: 1px solid #e7e0d4;
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+      font-family: 'Hind Siliguri', sans-serif;
+    }
+
+    .prose p {
+      text-align: justify;
+      text-indent: 24px;
+      margin: 0 0 12px;
+    }
+
+    .signature {
+      text-align: right;
+      font-weight: 700;
+      margin-top: 20px;
+      font-size: 16px;
+    }
+
+    /* Table of Contents */
+    .toc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .toc-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      line-height: 1.48;
+    }
+
+    .toc-table th {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--border);
+      padding: 5px 6px;
+      text-align: left;
+      font-family: 'Hind Siliguri', sans-serif;
+    }
+
+    .toc-table td {
+      border: 1px solid #e5ddd0;
+      padding: 3.5px 6px;
+      vertical-align: top;
+    }
+
+    .toc-table td.ch-col {
+      white-space: nowrap;
+      font-weight: 700;
+      color: #3f3630;
+      width: 58px;
+    }
+
+    .toc-table td.pg-col {
+      text-align: right;
+      white-space: nowrap;
+      font-weight: 600;
+      color: var(--accent);
+      width: 38px;
+    }
+
+    /* Shloka & Translation Blocks */
+    .mangalacharan {
+      text-align: center;
+      background: #faf6ee;
+      border: 1px solid #e2d7c3;
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-weight: 600;
+      color: #3b1719;
+    }
+
+    .page-block {
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .page-block:last-child {
+      border-bottom: none;
+    }
+
+    .orig-page-badge {
+      display: inline-block;
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #f3c6c6;
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .shloka-section {
+      background: #fbf8f1;
+      border-left: 3px solid var(--accent);
+      padding: 12px 16px;
+      margin-bottom: 12px;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .shloka-label, .anubad-label {
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .anubad-label {
+      color: #1e3a5f;
+    }
+
+    .ch-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-family:"Hind Siliguri",sans-serif;font-size:14px;font-weight:600;margin:0 0 18px;padding:8px 0;border-bottom:1px solid var(--border)}
+.ch-nav+.chapter-banner{margin-top:6px}
+.sheet>.ch-nav:last-child{border-bottom:0;border-top:1px solid var(--border);margin:18px 0 0}
+.ch-nav a{color:var(--accent);text-decoration:none}.ch-nav a:hover{text-decoration:underline}.ch-nav .soon{color:var(--muted);font-weight:500}
+a.btn{text-decoration:none;display:inline-block}
+.toc-table a{color:var(--accent);text-decoration:none}.toc-table tr.na td{color:#a8a29e}.toc-note{text-align:center;color:var(--muted);font-family:"Hind Siliguri",sans-serif;font-size:14px}
+.read-btn{display:inline-block;background:#b91c1c;color:#fff;text-decoration:none;font-weight:700;padding:10px 22px;border-radius:8px;font-family:"Hind Siliguri",sans-serif}
+hr.dbl{border:0;border-top:2px double var(--border);margin:34px 0 28px}
+p.plain{text-align:justify}
+.two-col .shloka-body {
+      column-count: 2;
+      column-gap: 24px;
+      column-rule: 1px solid #e5dccb;
+    }
+
+    .two-col .anubad-body {
+      column-count: 2;
+      column-gap: 24px;
+      column-rule: 1px solid #e5dccb;
+    }
+
+    .shloka-item {
+      margin: 0 0 8px;
+      break-inside: avoid;
+      font-size: 0.96em;
+    }
+
+    .speaker {
+      font-weight: 700;
+      color: var(--accent);
+      margin: 10px 0 6px;
+      text-align: center;
+      break-after: avoid;
+    }
+
+    .anubad-section {
+      padding: 6px 4px;
+    }
+
+    .anubad-body p {
+      text-align: justify;
+      margin: 0 0 10px;
+    }
+
+    .footnotes {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px solid #e2d9cb;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .colophon {
+      text-align: center;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 18px 0 6px;
+      font-size: 16px;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1c1917;
+      color: #fef3c7;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+      z-index: 200;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .toast.show {
+      opacity: 1;
+    }
+
+    @media (max-width: 720px) {
+      .sheet {
+        padding: 20px 14px;
+      }
+      .title-page {
+        min-height: auto;
+        padding: 32px 16px;
+      }
+      .toc-grid {
+        grid-template-columns: 1fr;
+      }
+      .two-col .shloka-body,
+      .two-col .anubad-body {
+        column-count: 1;
+      }
+    }
+
+    /* Print / Save as Clear Text PDF Styles */
+    @page {
+      size: A4 portrait;
+      margin: 14mm 14mm 16mm 14mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+      }
+      .toolbar, .toast {
+        display: none !important;
+      }
+      .book-container {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+      }
+      .sheet {
+        box-shadow: none !important;
+        border: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        page-break-after: always;
+        break-after: page;
+      }
+      .sheet:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+      .title-page {
+        min-height: 255mm;
+        padding: 22mm 14mm !important;
+      }
+      .shloka-section {
+        background: #faf8f4 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  
+@media print{.ch-nav{display:none!important}}
+.mantra-block{background:#fbf8f1;border:1px solid #e2d7c3;border-radius:6px;padding:12px 16px;margin:0 0 12px}.mantra-block p{margin:0 0 6px}
+</style>
+</head>
+<body class="two-col">
+<div class="toolbar">
+  <div class="toolbar-brand"><strong>📖 দেবীপুরাণম্ — দশমোঽধ্যায়ঃ।</strong><span>দেবীপুরাণম্ • মূল শ্লোক ও বঙ্গানুবাদ</span></div>
+  <div class="toolbar-actions">
+    <a class="btn" href="/pathagar/">← পাঠাগার</a>
+    <a class="btn" href="./">📑 সূচীপত্র</a>
+    <button class="btn btn-active" id="btnTwoCol" onclick="setLayout('two-col')">২-কলাম</button>
+    <button class="btn" id="btnOneCol" onclick="setLayout('one-col')">১-কলাম</button>
+    <button class="btn" onclick="changeFontSize(-1)">A−</button>
+    <button class="btn" onclick="changeFontSize(1)">A+</button>
+    <button class="btn btn-primary" onclick="window.print()">📄 PDF</button>
+  </div>
+</div>
+<main class="book-container" id="bookRoot">
+<section class="sheet"><nav class="ch-nav"><a href="adhyay-09.html">← নবমোঽধ্যায়ঃ।</a><a href="./">সূচীপত্র</a><a href="adhyay-11.html">একাদশোঽধ্যায়ঃ। →</a></nav><div class="chapter-banner"><h2 class="book-name">দেবীপুরাণম্।</h2><div class="chapter-name">দশমোঽধ্যায়ঃ। (যোগপ্রকরণম্ — ১ম হইতে ১০ম পরিচ্ছেদ)</div></div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ৪৯–৫১ — যোগপ্রকরণম্ : প্রথমঃ পরিচ্ছেদঃ (শ্লোক ১–২৪)</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><div class="speaker">শক্র উবাচ।</div><p class="shloka-item">নন্দিনা পদমালা তু শ্রুতা দেব্যৈ ভবস্য চ।<br>
+তস্যাঃ সাধনবীর্য্যোক্তং কথং তাং নারদো লভেৎ ॥ ১</p><div class="speaker">ব্রহ্মোবাচ।</div><p class="shloka-item">সনৎকুমারং বরদং তপসা ধূতকল্মষম্।<br>
+মম পুত্রং মহাপ্রাজ্ঞং শিবভাবেন ভাবিতম্ ॥ ২</p><p class="shloka-item">তেন আরাধ্য নন্দীশং শিবতুল্যং মহাব্রতম্।<br>
+পরিপৃচ্ছ্য যথান্যায়ং যোগশাস্ত্রমনুত্তমম্ ॥ ৩</p><p class="shloka-item">শিবসিদ্ধান্তমার্গেণ বেদশাস্ত্রাগমেন চ।<br>
+স চ যোগং সমাসাদ্য কৃতবুদ্ধির্মহামুনিঃ ॥ ৪</p><p class="shloka-item">বিদ্যাঞ্চ প্রাপ্তবাংস্তস্য নন্দীশস্য প্রসাদতঃ ॥ ৫</p><p class="shloka-item">তথা তেনাপি সা বিদ্যা সংযোগান্নারদায় চ।<br>
+আরাধ্যমানঃ কালেন দত্তবান্ মুনিপুঙ্গবঃ ॥ ৬</p><p class="shloka-item">যেন যোগেনাসৌ যোগী সবিদ্যোঽপ্যজরামরঃ।<br>
+তপতি ধ্রুবমার্গস্থঃ শিবযোগপ্রভাবতঃ ॥ ৭</p><div class="speaker">শক্র উবাচ।</div><p class="shloka-item">যেন যোগেন সা বিদ্যা ব্রতহীনেঽপি সিধ্যতি।<br>
+তচ্চ দেব সমাখ্যাহি যেনৈব সর্ব্বতো ভবেৎ ॥ ৮</p><p class="shloka-item">কিং যোগঃ কেন বা দেব প্রাপ্যতে সুরপূজিত।<br>
+এতদেব মহাভাগ্যং শ্রোতুমিচ্ছামি তত্ত্বতঃ ॥ ৯</p><div class="speaker">ব্রহ্মোবাচ।</div><p class="shloka-item">সনৎকুমারং বরদং কোটিসূর্য্যসমপ্রভম্।<br>
+মেরুপৃষ্ঠাশ্রিতং দৃষ্ট্বা সর্ব্বভূতনমস্কৃতম্ ॥ ১০</p><p class="shloka-item">প্রণম্য শিরসা তস্মৈ যোগাচার্য্যায় নারদঃ।<br>
+পরিপৃচ্ছতি যত্নেন সুসূক্ষ্মং যোগমুত্তমম্ ॥ ১১</p><p class="shloka-item">যথা তু প্রাপ্যতে যোগস্তথা মে ব্রূহি তত্ত্বতঃ।<br>
+ভগবন্ শ্রোতুমিচ্ছামি তন্মে কথয় সুব্রত।<br>
+কেনোপায়েন তদ্যোগং প্রাপ্যতে ঋষিসত্তম ॥ ১২</p><p class="shloka-item">প্রোবাচ ভগবান্ সর্ব্বশাস্ত্রবিশারদঃ।<br>
+শৃণু নারদ বক্ষ্যামি যোগং সংক্ষেপতস্তব ॥ ১৩</p><p class="shloka-item">পুষ্পভূতেষু শাস্ত্রেষু মধুবৎ সারমুদ্ধৃতম্।<br>
+যোগধর্ম্মং প্রবক্ষ্যামি নমস্কৃত্বা মহেশ্বরম্ ॥ ১৪</p><p class="shloka-item">জ্ঞানাদ্ভবতি বৈরাগ্যং বৈরাগ্যাদ্ধর্ম্মসঞ্চয়ঃ।<br>
+ধর্ম্মাচ্চ যোগো ভবতি যোগান্মাহেশ্বরা গুণাঃ ॥ ১৫</p><p class="shloka-item">পূর্ব্বং জ্ঞানাগমং কৃত্বা বিরক্তো ধর্ম্মমাচরেৎ।<br>
+অতিপ্রসঙ্গো জ্ঞানেষু ন কার্য্যঃ সিদ্ধিমিচ্ছতা ॥ ১৬</p><p class="shloka-item">ধর্ম্মঃ প্রযত্নতঃ কার্য্যো যোগিনা তু বিশেষতঃ।<br>
+নাস্তি ধর্ম্মাদৃতে যোগ ইতি যোগবিদো বিদুঃ ॥ ১৭</p><p class="shloka-item">যথাদেশং যথাকালং যথাদ্রব্যং যথাক্রমম্।<br>
+যথোপদিষ্টঃ কর্ত্তব্যো ধর্ম্মো ধর্ম্মফলাথিতিঃ ॥ ১৮</p><p class="shloka-item">সুখানি ন চ ধর্ম্মাশ্চ নাধর্ম্মাশ্চাসুখানি চ।<br>
+সুখার্থী বা ত্যজেদ্ধর্ম্মং ধর্ম্মার্থী বা ত্যজেৎ সুখম্ ॥ ১৯</p><p class="shloka-item">বরং নোপার্জ্জিতো ধর্ম্মো ন চৈবাপরিবীক্ষিতঃ (ক)।<br>
+তস্মাৎ কৃতস্য ধর্ম্মস্য কর্ত্তব্যং পরিরক্ষণম্ ॥ ২০</p><p class="shloka-item">অন্যথা ক্রিয়তে ধর্ম্মো অন্যথা চোপদিশ্যতে।<br>
+কর্ত্তব্যশ্চোপদেষ্টব্যো ধর্ম্মো ধর্ম্মপরায়ণৈঃ ॥ ২১</p><p class="shloka-item">সর্ব্বধর্ম্মান্ পরিত্যজ্য যতিধর্ম্মং সমাচরেৎ।<br>
+যতিধর্ম্মপরিভ্রষ্টো হ্যধর্ম্মফলমশ্নুতে ॥ ২২</p><p class="shloka-item">যতিধর্ম্মস্য সম্ভাবঃ শ্রূয়তাং গুণদোষতঃ।<br>
+অপ্রমাদাৎ পরা সিদ্ধিঃ প্রমাদান্নারকী ধ্রুবম্ ॥ ২৩</p><p class="shloka-item">পূর্ব্বং ধর্ম্মং চরিত্বা ব্রতযমনিয়মৈঃ শাস্ত্রদৃষ্টৈরুপায়ৈ-<br>
+র্ভূয়ো মানুষ্যভাবে হল-শকটঘটৈঃ ক্লেশয়িত্বা শরীরম্।<br>
+ইষ্টান্ ভুঞ্জীত ভোগান্ বিশসনরচিতান্ প্রায়শো ধর্ম্মলব্ধান্<br>
+পশ্চাদ্ভিন্নে তু দেহে প্রবিশতি নরকং দুষ্কৃতঞ্চোপভুঙ্ক্তে ॥ ২৪</p></div></div>
+<div class="colophon"><strong>ইতি সনৎকুমারীয়ে যোগশাস্ত্রে প্রথমঃ পরিচ্ছেদঃ ॥</strong></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>ইন্দ্র বলিলেন,—নন্দী পদমালা বিদ্যা দেবীর নিকট শ্রবণ করেন, দেবী শিবের নিকট এই মহাবিদ্যা-সাধন প্রণালী শ্রবণ করেন; নারদ এ বিদ্যা কোথা হইতে পাইলেন? ব্রহ্মা বলিলেন,—তপোদগ্ধপাপরাশি, শিবভাবে ভাবিত, বরদাতা মহাপ্রাজ্ঞ সনৎকুমার নামে আমার এক পুত্র আছে জান ত? তিনি মহাব্রতধারী শিবতুল্য নন্দীশ্বরের আরাধনা করিয়া যথানিয়মে তাঁহার নিকট অত্যুত্তম যোগশাস্ত্র জিজ্ঞাসা করেন। শিবের সিদ্ধান্ত-পথানুসারে এবং শ্রুতিশাস্ত্রাদির মতানুসারে প্রকৃত যোগ করা যায় কিরূপে? তারপর সেই পরম বুদ্ধিসম্পন্ন মহর্ষি নন্দীর নিকট যোগশাস্ত্র প্রাপ্ত হইয়া তাঁহারই প্রসাদে পদমালা বিদ্যাও লাভ করেন। অনন্তর সনৎকুমার মুনিসত্তম নারদ কর্তৃক আরাধিত হইয়া সেই বিদ্যা তাঁহাকে যথাকালে প্রদান করেন। যোগী নারদ সেই শৈবযোগ ও বিদ্যার বলে অজর অমর হইয়া ধ্রুবপথে অবস্থিত হইয়া তপস্যা করিয়া থাকেন। ১–৭।</p><p>ইন্দ্র বলিলেন,—যে যোগপ্রভাবে সেই বিদ্যা ব্রতহীন ব্যক্তির পক্ষেও সিদ্ধ হয় ও যাহাতে সর্ব্বকার্য্যে যোগ্য হয়, হে দেব! তাহা কীর্ত্তন করুন। হে দেবপূজ্য! কিরূপ যোগ, কীদৃশ ব্যক্তিই বা তাহাতে অধিকারী, মহাভাগ্যকারী এই কথা যথার্থ শ্রবণ করিতে আমার অভিলাষ। ব্রহ্মা বলিলেন,—সুমেরু পর্ব্বতোপরি আসীন, কোটি সূর্য্যসমপ্রভ, সর্ব্বভূতনমস্কৃত, বরপ্রদ যোগাচার্য্য সনৎকুমারকে অবলোকনপূর্ব্বক নারদ তাঁহাকে প্রণাম করিয়া অতি সূক্ষ্ম উত্তম যোগের কথা জিজ্ঞাসা করিয়াছিলেন—হে ভগবন্ সুব্রত ঋষিসত্তম! আমি শুনিতে ইচ্ছা করি, কোন উপায়ে যোগ লাভ করিতে পারা যায়, তাহা আমাকে যথার্থতঃ বলুন। সর্ব্বশাস্ত্রবিশারদ ভগবান্ সনৎকুমার নারদকে বলিতে লাগিলেন,—হে নারদ! যোগপ্রণালী সংক্ষেপে আমি তোমার নিকট কীর্ত্তন করিতেছি, শ্রবণ কর। ৮–১৩।</p><p>শাস্ত্র সকল পুষ্পস্বরূপ; যোগধর্ম্ম তাহার সারোদ্ধার মধুস্বরূপ; আমি মহেশ্বরকে নমস্কার করিয়া যোগধর্ম্ম বলিতেছি। শাস্ত্রজ্ঞানের ফল বৈরাগ্য, বৈরাগ্যই প্রকৃত ধর্ম্মসঞ্চয়ের মূল। ধর্ম্ম যোগের কারণ, যোগ হইতে শৈবগুণপ্রাপ্তি হয়। পূর্ব্বে জ্ঞানোপার্জন করিয়া বৈরাগ্য সহকারে ধর্ম্মোপার্জন করিবে। সিদ্ধিপ্রার্থী ব্যক্তি জ্ঞানোপার্জনেও অত্যাসক্তি করিবে না। যোগী ব্যক্তি ধর্ম্মোপার্জন বিষয়ে বিশেষ যত্ন করিবে। ধর্ম্ম ব্যতীত যোগসিদ্ধি হয় না, যোগবেত্তারা ইহা জানেন। ধর্ম্মফলার্থীগণ দেশ, কাল, দ্রব্য, ক্রম এবং উপদেশ অনুসারে ধর্ম্মসঞ্চয় করিবে। সুখের নাম ধর্ম্মও নহে, অধর্ম্মও নহে; যে ব্যক্তি আপাত সুখাভিলাষী হইবে, তাহার ধর্ম্ম পরিত্যাগ করিতে হয়, আর যে ধর্ম্মার্থী হইবে, তাহার আপাত সুখ ত্যাগ করিতে হয়। বরং ধর্ম্মোপার্জন না হওয়া ভাল, তথাপি অর্জন করিয়া রক্ষা না করা ভাল নয়। অতএব অর্জ্জিত ধর্ম্ম রক্ষা করা অতীব কর্ত্তব্য। এক প্রকারে ধর্ম্ম অনুষ্ঠান করা যায়, কিন্তু উপদেশ করা যায় অন্যরূপ—তাহা ভাল নহে; ধর্ম্মপরায়ণেরা ধর্ম্মের অনুষ্ঠান ও উপদেশ একপ্রকারই করিয়া থাকেন। ১৪–২১।</p><p>সর্ব্বধর্ম্ম পরিত্যাগ করিয়া যতিধর্ম্ম অবলম্বন করিবে। কিন্তু যতিধর্ম্ম হইতে ভ্রষ্ট হইলে অধর্ম্মফল ভোগ হয়। যতিধর্ম্মের দোষগুণ শ্রবণ কর। অপ্রমাদী হইলে যতিধর্ম্মে পরম সিদ্ধি হয়, প্রমাদী হইলে নরক—ইহা সিদ্ধান্ত। পূর্ব্বজন্মে ধর্ম্মনিষ্ঠ ব্রতানুষ্ঠান প্রভৃতি শাস্ত্রদৃষ্ট উপায় দ্বারা ধর্ম্ম আচরণ করিয়া স্বর্গলাভের পর পুনরায় মনুষ্যদেহ প্রাপ্তি হইলে হলচালকতা, শকটচালকতা এবং কুম্ভাদি বহন দ্বারা সেই শরীরকে ক্লেশ দিতে হয়; তারপর হিংসানিষ্পন্ন অধর্ম্মলব্ধ ঈপ্সিত ভোগ্য ভোগ করিবার পরে সেই দেহ নষ্ট হইলে নরকপ্রবিষ্ট হইয়া পাপের ফল ভোগ করিতে হয়। ২২–২৪। প্রথম পরিচ্ছেদ সমাপ্ত।</p></div></div>
+<div class="footnotes"><strong>পাঠান্তর:</strong> (ক) ন চৈব পরিবিক্ষিতঃ ইতি পাঠান্তরম্।</div>
+</div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ৫১–৫২ — যোগঃ : দ্বিতীয়ঃ পরিচ্ছেদঃ (শ্লোক ১–৯)</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><p class="shloka-item">অবিশেষা বিশেষেভ্যঃ কারণত্বাৎ পরাঃ স্মৃতাঃ।<br>
+ইন্দ্রিযেভ্যশ্চ তেভ্যশ্চ অহঙ্কারো বিশিষ্যতে ॥ ১</p><p class="shloka-item">অহঙ্কারাৎ পরা বুদ্ধিঃ সর্ব্বতশ্চাগ্রজো মহান্।<br>
+মহতঃ পরমব্যক্তমব্যক্তাৎ পরমঃ পরঃ ॥ ২</p><p class="shloka-item">সর্ব্বকারণনিগূঢ়ৈর্যস্যান্তো নোপলভ্যতে।<br>
+তচ্চ পঞ্চবিংশতিমং তত্ত্বং পুরুষাদীশ্বরঃ পরঃ ॥ ৩</p><p class="shloka-item">যঃ শ্রেষ্ঠঃ সর্ব্বভূতানাং কারণানাঞ্চ কারণম্।<br>
+তমীশানং শিবং জ্ঞাত্বা নরো নির্ব্বাণমর্হতি ॥ ৪</p><p class="shloka-item">অষ্টৌ প্রকৃতয়ো জ্ঞেয়া বিকারাশ্চৈব ষোড়শ।<br>
+কার্য্যঞ্চ কারণঞ্চৈব দ্বারা দ্বারিত্বমেব চ ॥ ৫</p><p class="shloka-item">বিপর্য্যয়ো হ্যশক্তিশ্চ তুষ্টিঃ সিদ্ধিরনুগ্রহঃ।<br>
+সুখং দুঃখঞ্চ মোহশ্চ প্রমাণান্যন্তরাণি চ ॥ ৬</p><p class="shloka-item">দৈবমষ্টবিধং জ্ঞেয়ং তৈর্য্যগ্‌যোন্যং পঞ্চধা।<br>
+সর্ব্বমেকঞ্চ মানুষ্যমেতৎ সংসারমণ্ডলম্ ॥ ৭</p><p class="shloka-item">তত্ত্বসর্গং ভাবসর্গং ভূতসর্গঞ্চ যে বিদুঃ।<br>
+ঈশ্বরং পুরুষঞ্চৈব স চ বিদ্বান্ স উচ্যতে (ক) ॥ ৮</p><p class="shloka-item">তৎপক্ষকো যস্তু বিবিক্তবুদ্ধিঃ (খ) জিতেন্দ্রিয়ো নিত্যমহিংসকশ্চ।<br>
+বিজ্ঞায় সাংখ্যং পরমঞ্চ যোগং যোগাভ্যাসাৎ সর্ব্বদুঃখান্তমেতি ॥ ৯</p></div></div>
+<div class="colophon"><strong>ইতি সনৎকুমারীয়ে যোগে দ্বিতীয়ঃ পরিচ্ছেদঃ ॥</strong></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>পঞ্চ তন্মাত্র (শব্দতন্মাত্র, স্পর্শতন্মাত্র, রূপতন্মাত্র, রসতন্মাত্র এবং গন্ধতন্মাত্র) পঞ্চভূতের কারণ বলিয়া শ্রেষ্ঠ। পঞ্চতন্মাত্র এবং একাদশ ইন্দ্রিয় অপেক্ষা অহঙ্কার প্রধান; বুদ্ধি অহঙ্কার হইতেও শ্রেষ্ঠ। এই বুদ্ধি বা মহত্তত্ত্ব সর্ব্ব জন্য-পদার্থের অগ্রজ। প্রকৃতি বুদ্ধি হইতে শ্রেষ্ঠ, পুরুষ প্রকৃতি অপেক্ষা শ্রেষ্ঠ। পুরুষের অন্ত সমাহিতচিত্ত যোগিগণেরও অনুপলভ্য। পুরুষই পঞ্চবিংশতিতম তত্ত্ব। ঈশ্বর পুরুষ হইতেও প্রধান। যিনি সর্ব্বভূতের সৃষ্টিকর্ত্তা, কারণসমূহের কারণ—শিবই সেই ঈশ্বর, ইহা জানিলে নির্ব্বাণ লাভ হয়। প্রকৃতি আট (মূল প্রকৃতি, মহত্তত্ত্ব, অহঙ্কার এবং পঞ্চ তন্মাত্র), বিকার পদার্থ ষোড়শ (একাদশ ইন্দ্রিয় ও পঞ্চভূত), কার্য্য, কারণ, দ্বার, দ্বারী, বিপর্য্যয়, অশক্তি, তুষ্টি, সিদ্ধি, অনুগ্রহসর্গ, সুখ, দুঃখ, মোহ, প্রমাণ, অষ্টবিধ দেবযোনি, পঞ্চবিধ তির্য্যগ্‌যোনি, এক প্রকার মনুষ্য—এই সংসারমণ্ডল। তত্ত্বসর্গ, ভাবসর্গ, ভূতসর্গ, ঈশ্বর এবং পুরুষ যাঁহারা অবগত আছেন, তাঁহাদিগকে বিদ্বান্ বলা যায়। সংসারবিরক্ত, জিতেন্দ্রিয়, নিত্য অহিংসক পণ্ডিত ব্যক্তি পরম সাংখ্যযোগ অবগত হইয়া যোগাভ্যাস করিলে সর্ব্বদুঃখের অবসান হয়। ১–৯। দ্বিতীয় পরিচ্ছেদ সমাপ্ত।</p></div></div>
+<div class="footnotes"><strong>পাঠান্তর:</strong> (ক) লিঙ্গপ্রাণাষ্টকং জ্ঞেয়ং গুণাশ্চ সহ বৃত্তিভিঃ। নিমিত্তং নৈমিত্তিকঞ্চ সঞ্চরং প্রতিসঞ্চরম্। অব্যক্তং চৈব ব্যক্তঞ্চ অনিত্যং নিত্যমেব চ। অচেতনঞ্চেতনঞ্চ অভোগ্যং ভোগ্যমেব চ।—ইদমধিকং পদ্যদ্বয়ং ক্বচিৎ। (খ) বিরক্তবুদ্ধিঃ ইতি পাঠান্তরম্।</div>
+</div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ৫২–৫৩ — যোগঃ : তৃতীয়ঃ পরিচ্ছেদঃ (শ্লোক ১–১১)</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><p class="shloka-item">ঈশ্বরঃ পুরুষোঽব্যক্তং যেঽর্থাঃ প্রাগপি সূচিতাঃ।<br>
+তেষাং সাধর্ম্ম্যবৈধর্ম্ম্যমুপদেক্ষ্যামি তত্ত্বতঃ ॥ ১</p><p class="shloka-item">সর্ব্বে সূক্ষ্মাদনুৎপন্নাঃ সর্ব্বে সর্ব্বগতাশ্চ তে।<br>
+সর্ব্বে নিত্যা হ্যকম্পাশ্চ সর্ব্বে সংসর্গধর্ম্মিণঃ ॥ ২</p><p class="shloka-item">অবাহিকা অবষ্টব্ধাশ্চ সর্ব্বে নিরবয়বাস্তথা।<br>
+ভূতপ্রেতস্য লিঙ্গাশ্চ প্রধানপুরুষেশ্বরাঃ ॥ ৩</p><p class="shloka-item">ত্রিগুণং প্রসবং ধর্ম্মমজ্ঞং ভোগ্যমচেতনম্।<br>
+অস্বতন্ত্রমশুদ্ধঞ্চ প্রধানমিতি চোচ্যতে ॥ ৪</p><p class="shloka-item">নির্গুণৌ চেতনৌ শুদ্ধাবুভৌ প্রসবধর্ম্মিণৌ।<br>
+জ্ঞানঞ্চাথ কর্ত্তৃত্বং ভোক্তৃত্বমুভয়োরপি ॥ ৫</p><p class="shloka-item">অনেকগুণসম্পূর্ণঃ প্রোচ্যতে গুণবুদ্ধিভিঃ।<br>
+সাপেক্ষো দর্শকারী চ অসর্ব্বজ্ঞো হ্যসর্ব্বকৃৎ ॥ ৬</p><p class="shloka-item">একঃ পতিঃ সমঃ পূর্ণো অপ্রাপ্তো গুণবুদ্ধিভিঃ।<br>
+নিরপেক্ষো দর্শকারী সর্ব্বজ্ঞঃ সর্ব্বকৃচ্ছিবঃ ॥ ৭</p><p class="shloka-item">অস্বতন্ত্রমিদং সর্ব্বং জগৎ স্থাবরজঙ্গমম্।<br>
+যৎ সাংখ্যানাঞ্চ বুধ্যন্তে (ক) রুদ্রমায়াবিমোহিতাঃ ॥ ৮</p><p class="shloka-item">অনন্তশক্তির্ভগবান্ সর্ব্বযোগেশ্বরেশ্বরঃ।<br>
+পশূনামর্থসিদ্ধার্থং সর্ব্বার্থেষু প্রবর্ত্ততে ॥ ৯</p><p class="shloka-item">কারুণ্যাৎ সর্ব্বভূতানাং সংসারপরিবর্ত্তিনাম্।<br>
+ঈশ্বরস্যাপ্রমেয়স্য প্রবৃত্তিমৃষয়ো বিদুঃ ॥ ১০</p><p class="shloka-item">অগ্র্যং দুঃখং তামসানাং বিধত্তে<br>
+রজসা দুঃখং রাজসানাং বিধত্তে।<br>
+পরমং সৌখ্যং সাত্ত্বিকানাং বিধত্তে<br>
+কর্ম্মাপেক্ষা হীশ্বরস্য প্রবৃত্তিঃ ॥ ১১</p></div></div>
+<div class="colophon"><strong>ইতি সনৎকুমারীয়ে যোগে তৃতীয়ঃ পরিচ্ছেদঃ ॥</strong></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>ঈশ্বর, পুরুষ এবং প্রকৃতি—এই যে তিন পদার্থের কথা পূর্ব্বে বলিয়াছি, তাহাদিগের সাধর্ম্ম্য ও বৈধর্ম্ম্য যথার্থতঃ উপদেশ করিব। উক্ত তিন পদার্থ সকলেই সূক্ষ্ম, অনাদি, সর্ব্বব্যাপক, নিত্য, নিষ্ক্রিয় এবং সংসর্গধর্ম্মী। তাহারা সকলেই বিকার পদার্থ হইতে পৃথক্, অতীন্দ্রিয়, নিরবয়ব এবং অনুমেয়। প্রকৃতি বা প্রধান ত্রিগুণাত্মক, প্রসবধর্ম্মী, ভোগ্য, অচেতন, অস্বতন্ত্র এবং অশুদ্ধ। পুরুষ এবং ঈশ্বর নির্গুণ, চেতন, শুদ্ধ এবং অপ্রসবধর্ম্মী; জ্ঞান, কর্ত্তৃত্ব এবং ভোক্তৃত্ব পুরুষ এবং ঈশ্বরের ঔপচারিক সাধর্ম্ম্য। পুরুষ গুণদোষে লিপ্ত, অনেক, অপূর্ণ, সাপেক্ষ, অসমীক্ষ্যকারী, অসর্ব্বজ্ঞ এবং সর্ব্ববিষয়ে কর্ত্তা নহেন। আর ঈশ্বর শিব এক, জগৎপতি, পূর্ণ, গুণদোষে অলিপ্ত, নিরপেক্ষ, সমীক্ষ্যকারী, সর্ব্বজ্ঞ এবং সর্ব্বকর্ত্তা। এই চরাচর নিখিল জগৎ পরাধীন। শিবমায়া-বিমোহিত ব্যক্তিগণ ইহাতে ঈশ্বরকে অবগত হইতে সমর্থ হয় না; একমাত্র সাংখ্যযোগের প্রভাবে তাঁহাকে অবগত হওয়া যায়। সর্ব্বযোগেশ্বরেশ্বর অনন্তশক্তিসম্পন্ন ভগবান্ প্রজাগণের কার্য্যসিদ্ধির নিমিত্ত সর্ব্ববিষয়ে প্রবৃত্ত হন। সংসারস্থিত সর্ব্ববিধ প্রাণিগণের প্রতি কৃপাবশতঃই অপ্রমেয় ঈশ্বরের কর্ম্মপ্রবৃত্তি—ঋষিগণ ইহা অবগত আছেন। ঈশ্বর তমোগুণাবলম্বী জনগণের অতীব দুঃখ বিধান করেন, রাজসিক ব্যক্তিগণের রজোগুণমূলক দুঃখ বিধান করেন, আর সাত্ত্বিকগণকে পরম সুখে অর্পণ করেন,—ঈশ্বরের প্রবৃত্তি মনুষ্যের কর্ম্মানুযায়িনী। ১–১১। তৃতীয় পরিচ্ছেদ সমাপ্ত।</p></div></div>
+<div class="footnotes"><strong>পাঠান্তর:</strong> (ক) যৎ সাংখ্যানাং বিরুধ্যন্তে ইতি ক্বচিৎ পাঠান্তরম্।</div>
+</div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ৫৩–৫৪ — যোগঃ : চতুর্থঃ পরিচ্ছেদঃ (শ্লোক ১–১২)</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><p class="shloka-item">যাবচ্ছরীরং ধ্রিয়তে যাবদ্বুদ্ধির্ন হীয়তে।<br>
+তাবজ্জ্ঞানঞ্চ যোগঞ্চ সেবেদ্বৈরাগ্যমেব চ ॥ ১</p><p class="shloka-item">ইহৈব (ক) পরমং দুঃখং পরত্র পরমং সুখম্।<br>
+তস্মাদ্দুঃখপ্রহাণার্থং যোগধর্ম্মং সমাচরেৎ ॥ ২</p><p class="shloka-item">ধৃতিমান্ সর্ব্বতত্ত্বজ্ঞোঽপ্রমাদী নিয়মে স্থিতঃ।<br>
+পরং বৈরাগ্যমাস্থায় ধ্যানযোগপরায়ণঃ ॥ ৩</p><p class="shloka-item">জিতেন্দ্রিয়ো জিতপ্রাণো জিতনিদ্রো জিতাশনঃ।<br>
+জিতশ্রমো জিতদ্বন্দ্বঃ স্বল্পমাত্রপরিগ্রহঃ (খ) ॥ ৪</p><p class="shloka-item">অনির্ব্বিণ্ণোঽপ্রতিষ্ঠশ্চ নির্ম্মমো নিরহঙ্কৃতিঃ।<br>
+নিরামিষো নিরপেক্ষো নির্দ্বন্দ্বো নিষ্পরিগ্রহঃ ॥ ৫</p><p class="shloka-item">অহিংসকঃ সত্যবাদী শুচিঃ সন্তুষ্ট এব চ।<br>
+অক্রোধনো ধর্ম্মচারী (গ) গুরুভক্তো হ্যকম্পনঃ ॥ ৬</p><p class="shloka-item">সন্নিগৃহ্য সর্ব্বভূতেষু সর্ব্বলোকাভয়প্রদঃ।<br>
+পুণ্যান্ দেশাংশ্চরেন্নিত্যং সমলোষ্টাশ্মকাঞ্চনঃ ॥ ৭</p><p class="shloka-item">সকৃদ্ভৈক্ষ্যং দিবা সেবেদ্‌ রাত্রৌ চ স্থণ্ডিলে বসেৎ।<br>
+পরিপূতাভিরদ্ভিশ্চ নিত্যং কুর্য্যাৎ প্রয়োজনম্ ॥ ৮</p><p class="shloka-item">সন্নিধানং ন কুর্ব্বীত সর্ব্বাবস্থাঽপি (ঘ) ভিক্ষুকঃ।<br>
+সন্নিধানকৃতৈর্দোষৈর্যতিঃ সংজায়তে কৃমিঃ ॥ ৯</p><p class="shloka-item">সর্ব্বদুঃখপ্রতীকারং নৈব কুর্য্যান্ন কারয়েৎ।<br>
+উপেক্ষয়া বা ক্ষপয়েদথ শীঘ্রমুপক্রমেৎ ॥ ১০</p><p class="shloka-item">গ্রীষ্মহৈমন্তিকান্ মাসানষ্টৌ ভিক্ষুর্ব্বিচক্রমেৎ।<br>
+দয়ার্থং সর্ব্বভূতানামেকত্র বর্ষাস্বাবসেৎ ॥ ১১</p><p class="shloka-item">অনিবৃত্তে চ ন ঋতৌ পুনস্তত্র প্রতিবসেৎ।<br>
+উৎসৃষ্টচেলবসনো হ্যপপন্নভৈক্ষ্যো<br>
+ভৈক্ষ্যবৃত্তিরব্যক্তলিঙ্গী বিচরেৎ পৃথিব্যাম্।<br>
+যত্রাস্তমেতি রবিরাসথঃ পথঃ স তপ্যতি ॥ ১২</p></div></div>
+<div class="colophon"><strong>ইতি সনৎকুমারীয়ে যোগে চতুর্থঃ পরিচ্ছেদঃ ॥</strong></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>যাবৎ শরীর থাকে, যাবৎ বুদ্ধি বিনষ্ট না হয়, তাবৎ জ্ঞানযোগ এবং বৈরাগ্য অভ্যাস করা উচিত। এই কার্য্যে ইহকালে অত্যন্তই দুঃখ, কিন্তু পরকালে পরমসুখ; অতএব পারলৌকিক দুঃখহানির নিমিত্ত যোগধর্ম্ম অবলম্বনীয়। যোগাবলম্বনের নিয়ম এই;—ধৈর্য্যসম্পন্ন হইবে, সর্ব্বতত্ত্বে অভিজ্ঞ হইবে, অপ্রমাদী, নিয়মস্থ, পর বৈরাগ্য অবলম্বনপূর্ব্বক ধ্যানযোগপরায়ণ, জিতেন্দ্রিয়, প্রাণায়ামসেবী, জিতনিদ্র, জিতাহার এবং সুখ-দুঃখাদি দ্বন্দ্বসহিষ্ণু হইবে। জীবনরক্ষার জন্য প্রতিগ্রহ অতি অল্পই থাকিবে। আনন্দে থাকিবে, চিরদিন এক স্থানে থাকিবে না, মমতাহীন হইবে, নিরহঙ্কার হইবে, নিরামিষভোজী, নিরপেক্ষ, কলহাদিবর্জ্জিত, পরিজনসংসর্গশূন্য, অহিংসক, সত্যবাদী, শুচি, সন্তোষশীল, অক্রোধী, ধর্ম্মচারী ও গুরুভক্ত হইবে; যোগসাধনার সময়ে স্থিরভাবে অবস্থান করিবে। নিত্য পবিত্র দেশে বিচরণ করিবে। লোষ্ট্র, প্রস্তর এবং সুবর্ণে সমদর্শী হইবে। ১–৭।</p><p>দিবসে একবার মাত্র ভিক্ষা করিবে। রাত্রিতে স্থণ্ডিলে শয়ন করিবে। পবিত্র জল দ্বারা নিত্য প্রয়োজন সিদ্ধ করিবে। ভিক্ষুক (যোগী) যে অবস্থাপন্নই হউক, লোকের সঙ্গ করিবে না। সঙ্গদোষে যতি কৃমিরূপে জন্ম গ্রহণ করে। ঐহিক কোনরকম দুঃখপ্রতীকার করিবেও না, করাইবেও না; উপেক্ষা করিয়া সে দুঃখ কাটাইবে। ভিক্ষু হেমন্ত-গ্রীষ্ম প্রভৃতি ঋতুর অন্তর্গত আটমাস ভ্রমণ করিবে; আর সর্ব্বভূতের প্রতি দয়ার জন্য বর্ষাদি চারি মাস একস্থানেই থাকিবে। নির্দ্দিষ্ট সময় শেষ হইলে আর সেখানে থাকিবে না। চেলবসন ছাড়িয়া আচমন করিয়া পৃথিবীর যেখানে সূর্য্যাস্ত হয় এবং দিবা আছে, সেই পথেই ভিক্ষাচরণ করিতে যাইবে। ৮–১২। চতুর্থ পরিচ্ছেদ সমাপ্ত।</p></div></div>
+<div class="footnotes"><strong>পাঠান্তর:</strong> (ক) অমুত্রেতি পাঠান্তরম্। (খ) স্পর্শমাত্রেতি পাঠান্তরম্। (গ) ব্রহ্মচারীতি ক্বচিৎ পাঠঃ। (ঘ) সর্ব্বাবস্থাস্থিতি সমীচীনঃ পাঠঃ।</div>
+</div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ৫৪–৫৬ — যোগঃ : পঞ্চমঃ ও ষষ্ঠঃ পরিচ্ছেদঃ</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><div class="speaker">পঞ্চমঃ পরিচ্ছেদঃ।</div><p class="shloka-item">শূন্যাগারে গবাং গোষ্ঠে বৃক্ষমূলে চতুষ্পথে।<br>
+নদীতীরে শ্মশানে বা দেবতায়তনেষু চ ॥ ১</p><p class="shloka-item">অপ্রচ্ছন্নে নিবাতে চ নিঃশব্দে জনবর্জ্জিতে।<br>
+অসংসক্তে শুচৌ দেশে যোগদোষবিবর্জ্জিতে ॥ ২</p><p class="shloka-item">স্নাত্বা শুচিরুপস্পৃশ্য প্রণম্য শিরসা ভবম্।<br>
+যোগাচার্য্যান্ নমস্কৃত্য যোগং যুঞ্জীত যোগবিৎ ॥ ৩</p><p class="shloka-item">পদ্মকং স্বস্তিকং বাপি স্থলিকং জলিকং তথা।<br>
+পীঠার্দ্ধং চন্দ্রদণ্ডঞ্চ সর্ব্বতোভদ্রমেব চ ॥ ৪</p><p class="shloka-item">আসনং রুচিরং বদ্ধ্বা ঊর্দ্ধ্বকায় উদঙ্মুখঃ।<br>
+নাভ্যাং পদ্মাজলিৎ কৃত্বা নিশ্চলঃ সুসমাহিতঃ ॥ ৫</p><p class="shloka-item">ইন্দ্রিয়াণীন্দ্রিয়ার্থেভ্যঃ সর্ব্বেভ্যো বিনিবর্ত্তয়েৎ।<br>
+সর্ব্বসঙ্গান্ পরিত্যজ্য আত্মন্যাত্মানমাশ্রয়েৎ ॥ ৬</p><p class="shloka-item">উত্তমান্ মধ্যমান্ মন্দান্ সগর্ভাংস্ত্রিবিধাংস্তথা।<br>
+প্রাণায়ামান্ শনৈঃ কুর্য্যাৎ কুম্ভরেচকপূরকান্ ॥ ৭</p><p class="shloka-item">প্রাণায়ামৈর্দহেদ্দোষান্ ধারণাভিশ্চ কিল্বিষম্।<br>
+প্রত্যাহারেণ বিষয়ান্ ধ্যানেনাপীশ্বরান্ গুণান্ ॥ ৮</p><p class="shloka-item">গায়ত্র্যা যোগসিদ্ধ্যর্থং জপং কুর্য্যাৎ সমাহিতঃ।<br>
+বাচিকং বাহ্যজপ্যং বা ভক্ত্যা মানসমেব চ ॥ ৯</p><p class="shloka-item">জপ্যন্তু চিন্তয়েন্নিত্যং ন চ শূন্যো ভবেদ্দ্বিজঃ।<br>
+স্থিত্বা কালান্তরং কিঞ্চিদোমিত্যেতদনুস্মরেৎ ॥ ১০</p><p class="shloka-item">ওঙ্কারঃ প্রণবো ব্রহ্ম অক্ষরং পরমং পদম্ ॥ ১১</p><p class="shloka-item">ইত্যেতে ধ্যানসোপানা ঋষিভিঃ পরিকীর্ত্তিতাঃ।<br>
+যমনিয়মরতানাং বহুবিঘ্নভয়েষু চ লব্ধধৈর্য্যাণাম্।<br>
+ভবতি জয়ো বিদুষাং প্রাণবায়ুধারণলব্ধলক্ষণানাম্ ॥ ১২–১৩</p></div></div>
+<div class="colophon"><strong>ইতি সনৎকুমারীয়ে যোগে পঞ্চমঃ পরিচ্ছেদঃ ॥</strong></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>শূন্যগৃহ, গোষ্ঠ, বৃক্ষমূল, চতুষ্পথ, নদীতীর, শ্মশান, দেবালয় অথবা নির্জ্জন নিঃশব্দ, নির্ব্বাত, যোগদোষবর্জ্জিত, গোপনীয় পবিত্র দেশে যোগতত্ত্বাভিজ্ঞ ব্যক্তি স্নান ও আচমনের পর পবিত্র হইয়া শিবকে এবং যোগাচার্য্যগণকে প্রণাম করিয়া যোগাবলম্বন করিবে। পদ্মক, স্বস্তিক, স্থলিক, জলিক, পীঠার্দ্ধ, চন্দ্রদণ্ড এবং সর্ব্বতোভদ্র—এই সকলের মধ্যে যে কোন পবিত্র আসন অবলম্বন করিয়া ঊর্দ্ধ্বদেহে উত্তরাস্যে যোগ করিবে। নাভির নিকটে পদ্মমুকুলসদৃশ অঞ্জলিবন্ধনপূর্ব্বক স্থিরভাবে একাগ্রচিত্তে যোগ করিবে। সমুদয় ইন্দ্রিয়গণকে নিখিল ভোগ্য বস্তু হইতে নিবৃত্ত করিবে। সকল আসক্তি পরিত্যাগ করত আত্মাকে আত্মায় আশ্রিত করিবে। উত্তম, মধ্যম এবং মন্দ—এই ত্রিবিধ পূরক-কুম্ভক-রেচকনামক সগর্ভ প্রাণায়াম ক্রমে ক্রমে করিতে থাকিবে। প্রাণায়াম প্রভাবে দোষ নষ্ট হয়; ধারণা দ্বারা পাপ নষ্ট হয়; প্রত্যাহার দ্বারা বিষয়ানুরাগ দূর হয়; ধ্যানবলে ঈশ্বরগুণের উপরেও বৈতৃষ্ণ্য জন্মে। যোগসিদ্ধির জন্য যোগী একাগ্রচিত্তে ভক্তিসহকারে বাচিক, বাহ্যিক বা মানসিক গায়ত্রী জপ করিবে; জপকালে গায়ত্রী চিন্তা করিবে, একেবারে নিঃসম্পর্ক হইবে না। কিছুকাল থাকিয়া প্রণব স্মরণ করিবে; প্রণব সাক্ষাৎ ব্রহ্মস্বরূপ, প্রণব অবিনাশী পরম পদ। ধ্যানশীলগণের এই সকল উপায় ঋষিগণ কীর্ত্তন করিয়াছেন। যাঁহারা যম-নিয়মপরায়ণ, বহুবিঘ্নভয়েও যাঁহাদিগের ধৈর্য্যচ্যুতি হয় না, যাঁহারা প্রণবরূপ অস্ত্র দ্বারা লক্ষ্যভেদকরণে সমর্থ, সেই সব পণ্ডিতগণের জয়লাভ হয়। ১–১৩। পঞ্চম পরিচ্ছেদ সমাপ্ত।</p></div></div>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><div class="speaker">ষষ্ঠঃ পরিচ্ছেদঃ।</div><p class="shloka-item">যমানাং নিয়মানাঞ্চ অবান্তরক্রিয়াসু চ।<br>
+সর্ব্বদিগ্‌দেশকালেষু যোগাভ্যাসো বিশিষ্যতে ॥ ১</p><p class="shloka-item">যদি স্যাৎ পাতকং কিঞ্চিদ্ যোগী কুর্য্যাৎ প্রমাদতঃ।<br>
+যোগমেব নিষেবেত নান্যং মন্ত্রং কদাচন ॥ ২</p><p class="shloka-item">সর্ব্বেষামেব মন্ত্রাণাং যোগমন্ত্রং বিশিষ্যতে।<br>
+তস্মাদ্ যোগঃ সদা সেব্যঃ সর্ব্বাবস্থাগতৈরপি ॥ ৩</p><p class="shloka-item">যস্তু কায়কৃতান্ ভোগান্ ধ্যায়মানস্তু সেবতে।<br>
+অল্পবীর্য্যং হি তদ্যোগং যোগশাস্ত্রেষু গর্হিতম্ ॥ ৪</p><p class="shloka-item">যো ধ্যাতা যুঞ্জতে ধ্যানং যজ্জ্ঞেয়ং যৎ প্রয়োজনম্।<br>
+সর্ব্বাণ্যেতানি যো বেত্তি স যোগী যোক্তুমর্হতি ॥ ৫</p><p class="shloka-item">আত্মা ধ্যাতা মনো ধ্যানং ধ্যেয়ঃ সূক্ষ্মো মহেশ্বরঃ।<br>
+যত্তৎপরমমৈশ্বর্য্যং তদ্ধ্যানস্য প্রয়োজনম্ ॥ ৬</p><p class="shloka-item">দ্বে ব্রহ্মণী বেদিতব্যে শব্দব্রহ্ম পরঞ্চ যৎ।<br>
+শব্দব্রহ্মণি নিষ্ণাতঃ পরং ব্রহ্মাধিগচ্ছতি ॥ ৭</p><p class="shloka-item">অন্তঃশরীরপ্রভবমুদানপ্রেরিতঞ্চ যৎ।<br>
+বাগুচ্চার্য্যং শ্রোত্রবৃত্তি শব্দব্রহ্ম তদুচ্যতে ॥ ৮</p><p class="shloka-item">শব্দব্রহ্ম পরং ব্রহ্ম তস্মিন্ ক্ষীণে যদক্ষরম্।<br>
+সদা তং মনসা ধ্যায়েচ্ছ্রেয়োঽর্থী শ্রেয় আত্মনঃ ॥ ৯</p><p class="shloka-item">বক্তুকামো যথা বাচ্যমর্থং সম্প্রতিপদ্যতে।<br>
+বুদ্ধ্যহঙ্কারসংযুক্তো যথা ধ্যানং সমাচরেৎ ॥ ১০</p><p class="shloka-item">উপলব্ধিঃ স্মৃতির্ধ্যানং সঙ্কল্পঃ প্রণবং প্রতি।<br>
+কল্পনা ভাবনা চিন্তা ধ্যানমেতদ্ধি ধীয়তে ॥ ১১</p><p class="shloka-item">পবনবিরহিতো যথা প্রদীপঃ স্থিত ইব লক্ষ্যতে নিশ্চলস্বভাবঃ।<br>
+বিষয়বিরহিতং তথা হি চিত্তং স্থিতমিব লক্ষ্যতেঽমিতপ্রবৃত্তি ॥ ১২</p></div></div>
+<div class="colophon"><strong>ইতি সনৎকুমারীয়ে যোগে ষষ্ঠঃ পরিচ্ছেদঃ ॥</strong></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>সকল দিক্, দেশ ও কালেই যম, নিয়ম এবং অন্যান্য আভ্যন্তরীণ ক্রিয়াকলাপ অপেক্ষা যোগাভ্যাসই প্রধান। প্রমাদবশতঃ যোগীর যদি কোন পাতক হয়, তবে অন্য মন্ত্র নয়—যোগাভ্যাসই করিবে। সকল মন্ত্র অপেক্ষা যোগমন্ত্রই শ্রেষ্ঠ; অতএব যে অবস্থাতেই হউক না কেন, যোগাবলম্বন সর্ব্বদাই কর্ত্তব্য। যে ব্যক্তি শারীরিক ভোগ সকল চিন্তা করত যোগ অভ্যাস করে, তাহার যোগ স্বল্পবীর্য্য এবং যোগশাস্ত্রে নিন্দিত। যে ব্যক্তি ধ্যাতা, ধ্যান, ধ্যেয় এবং ধ্যান-প্রয়োজন অবগত আছে, সেই যোগীই যোগার্হ। আত্মা ধ্যাতা, মন ধ্যান, সূক্ষ্ম পরমেশ্বরই ধ্যেয়, পরমেশ্বরত্ব-প্রাপ্তিই ধ্যানের প্রয়োজন। শব্দব্রহ্ম এবং পরব্রহ্ম—এই দুই ব্রহ্ম জ্ঞাতব্য। শব্দব্রহ্মে কুশল হইলে পরব্রহ্ম প্রাপ্তি হয়। যাহা শরীর-মধ্যে প্রাদুর্ভূত, উদানবায়ুপ্রেরিত, বাগিন্দ্রিয়ের উচ্চার্য্য এবং শ্রোত্রগ্রাহ্য (শব্দ), তাহাই শব্দব্রহ্ম। আত্মহিতাভিলাষী ব্যক্তি মনে মনে সর্ব্বদা অক্ষর-পরব্রহ্মরূপী শব্দব্রহ্মের ধ্যান করিবে। যাহা বলিতে ইচ্ছা করিবে, তাহার তাহাই সিদ্ধ হইবে। বুদ্ধি এবং অহঙ্কার ধ্যানের উপকরণ। প্রণবের অনুভব, স্মরণ, ধ্যান, সঙ্কল্প, কল্পনা, ভাবনা এবং চিন্তা ধ্যান পদের অভিধেয়। নির্ব্বাতপ্রদেশস্থ দীপশিখা যেমন স্থির, সতত অস্থির চিত্তও বিষয়-বিমুক্ত হইলে তদ্রূপ স্থিরভাবাপন্ন হয়। ১–১২। ষষ্ঠ পরিচ্ছেদ সমাপ্ত।</p></div></div>
+</div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ৫৬–৫৭ — যোগঃ : সপ্তমঃ ও অষ্টমঃ পরিচ্ছেদঃ</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><div class="speaker">সপ্তমঃ পরিচ্ছেদঃ।</div><p class="shloka-item">ধ্যায়মানস্তমোঙ্কারং প্রাণৈর্যদি বিযুজ্যতে।<br>
+তস্য তৎ পরমৈশ্বর্য্যং ভিন্নে দেহে প্রবর্ত্ততে ॥ ১</p><p class="shloka-item">ওঙ্কারাদ্ ভ্রশ্যতে চিত্তং ক্ষিপ্তং ক্ষিপ্তং পুনঃ পুনঃ।<br>
+শব্দাদিভিরসম্পৃক্তং ভূয়স্তস্মিন্ বিযোজয়েৎ ॥ ২</p><p class="shloka-item">তথৈব যুঞ্জানঃ শ্রান্তঃ শ্রান্তঃ পুনঃ পুনঃ।<br>
+ক্রেমণ কালেন তদবাপ্নোতি গুহ্যাদ্ গুহ্যতরং পদম্ ॥ ৩</p><p class="shloka-item">দেবমানুষতির্য্যক্ষু জন্তুঃ কর্ম্মবশানুগঃ।<br>
+তাবদ্ ভ্রমতি সংসারে যাবদ্ যোগং ন বিন্দতি ॥ ৪</p><p class="shloka-item">নিবৃত্তং সর্ব্বসঙ্গেষু (ক) বুদ্ধ্যা চাধিষ্ঠিতং মনঃ।<br>
+চিত্তমোঙ্কারসংযুক্তং যোগান্নৈব নিবর্ত্ততে ॥ ৫</p><p class="shloka-item">অনেন ক্রমযোগেন যস্যোঙ্কারাধিবাসিতম্।<br>
+তস্যোঙ্কারং পরিত্যজ্য চিত্তং নান্যত্র গচ্ছতি ॥ ৬</p><p class="shloka-item">একমাত্রং দ্বিমাত্রং বা ত্রিমাত্রং কৃৎস্নমেব চ।<br>
+হ্রস্বং দীর্ঘং প্লুতং শান্তং শান্তেন মনসোদ্বহেৎ ॥ ৭</p><p class="shloka-item">তৈলধারামিবাচ্ছিন্নাং দীর্ঘঘণ্টানিনাদবৎ।<br>
+ওঙ্কারসন্ততিং কুর্য্যাৎ বিশুদ্ধেনান্তরাত্মনা ॥ ৮</p><p class="shloka-item">বিশুদ্ধমনসা যুক্তঃ শান্তাত্মা মোহবর্জ্জিতঃ।<br>
+আসাদ্য পরমং যোগমক্ষয়ং লভতে পদম্ ॥ ৯</p><p class="shloka-item">ওঙ্কারেণ বিশুদ্ধাত্মা পরং ব্রহ্মাধিগচ্ছতি।<br>
+পরে ব্রহ্মণি সন্ধায় সংসারাদ্বিপ্রমুচ্যতে ॥ ১০</p><p class="shloka-item">যো জ্ঞাত্বা বহুবিধদোষদুষ্টমেতং সংসারং সততমভিপ্রবর্ত্তমানম্।<br>
+যোগায় প্রবর্ত্ততে যোগমার্গবেত্তা সোঽভুঙ্ক্তে ফলমতুলং শিবপ্রসাদাৎ ॥ ১১</p></div></div>
+<div class="colophon"><strong>ইতি সনৎকুমারীয়ে যোগে সপ্তমঃ পরিচ্ছেদঃ ॥</strong></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>ওঙ্কার ধ্যান করিতে করিতে যদি প্রাণত্যাগ হয়, তাহা হইলে তাহার পরমেশ্বরত্ব-প্রাপ্তি হয়। লোকের চিত্ত অতীব বিক্ষিপ্ত, ওঙ্কার হইতে পুনঃপুনঃ ভ্রষ্ট হয়; কিন্তু শব্দাদি বিষয় হইতে তাহাকে সম্বন্ধহীন করিয়া ধ্যাতা পুনরায় ওঙ্কারে নিযুক্ত করিবে। যোগী বহুশ্রমেও যদি বিতৃষ্ণ না হয়, তাহা হইলে কালক্রমে সেই গুহ্য হইতে গুহ্যতর পদ প্রাপ্ত হইয়া থাকে। যাবৎ যোগাভ্যাস হয় না, প্রাণী তাবৎকাল কর্ম্মবশে দেবযোনি, মনুষ্যযোনি এবং তির্য্যগ্‌যোনিমধ্যে সংসারে ভ্রমণ করে। বুদ্ধ্যাধিষ্ঠিত চিত্ত সকলপ্রকার ভোগ্য বস্তু হইতে নিবৃত্ত হইয়া ওঙ্কারভাবনায় নিযুক্ত হইলে আর যোগপরাঙ্মুখ হয় না। এইরূপ ক্রমে যাহার চিত্ত ওঙ্কার কর্তৃক অধিবাসিত বা সম্পূর্ণ অধিকৃত হয়, তাহার চিত্ত ওঙ্কার পরিত্যাগ করিয়া অন্যত্র গমন করে না। যোগী শান্তচিত্তে হ্রস্ব, দীর্ঘ, প্লুত এবং শান্ত—একমাত্র, দ্বিমাত্র, ত্রিমাত্র এবং সমগ্র প্রণব ক্রমে অবলম্বন করিবে। যোগী বিশুদ্ধচিত্তে তৈলধারার ন্যায় অবিচ্ছিন্নভাবে দীর্ঘ ঘণ্টানিনাদের ন্যায় ওঙ্কারধারায় তৎপর থাকিবে। মোহবর্জ্জিত, শান্তচিত্ত যোগী বিশুদ্ধ চিত্তে পরম যোগ অবলম্বন করিয়া অক্ষয় পদ লাভ করে। ওঙ্কারযোগে বিশুদ্ধচিত্ত যোগী পরব্রহ্ম প্রাপ্ত হয়; পরব্রহ্ম-প্রাপ্তি হইলে সংসার হইতে বিমুক্ত হয়। যে ব্যক্তি সতত গমনশীল এই সংসারকে বহুতর দোষে দুষ্ট বিবেচনা করিয়া যোগমার্গে অভিজ্ঞ হইয়া যোগপ্রবৃত্ত হয়, শিবের প্রসাদে তাহার অতুল ফলভোগ হয়। ১–১১। সপ্তম পরিচ্ছেদ সমাপ্ত।</p></div></div>
+<div class="footnotes"><strong>পাঠান্তর:</strong> (ক) নিবৃত্তঃ সর্ব্বসর্গেভ্য ইতি পাঠান্তরম্।</div>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><div class="speaker">অষ্টমঃ পরিচ্ছেদঃ।</div><p class="shloka-item">একাগ্রপ্রণিধানাচ্চ অপ্রমাদাৎ তথৈব চ।<br>
+জানংস্তু সদা যোগং যোগদ্বারং প্রপশ্যতি ॥ ১</p><p class="shloka-item">যোগদ্বারং পরং গুহ্যং সর্ব্বপাপপ্রণাশনম্।<br>
+পবিত্রমণ্ডলঞ্চৈব দুৰ্দ্দর্শমকৃতাত্মভিঃ ॥ ২</p><p class="shloka-item">এতং পশ্যন্তি বিবুধা ন তির্য্যঞ্চো ন মানুষাঃ।<br>
+কামভোগপরিব্যগ্রা বহুপাপকৃতকিল্বিষাঃ ॥ ৩</p><p class="shloka-item">যোগদ্বারেণ যতয়ো যুক্তাত্মানো দৃঢ়ব্রতাঃ।<br>
+ওঙ্কাররথমারুহ্য গচ্ছন্তি পরমাং গতিম্ ॥ ৪</p><p class="shloka-item">যোগদ্বারমতীতানাং নান্যো লোকো বিধীয়তে।<br>
+যং গত্বা ন নিবর্ত্তন্তে প্রসাদাচ্ছঙ্করস্য চ ॥ ৫</p><p class="shloka-item">যথা পথি হিতং মার্গং গমনায়োপপদ্যতে।<br>
+তদ্বদ্ ব্রহ্মময়ং তত্ত্বমৈশ্বর্য্যায়োপপদ্যতে ॥ ৬</p><p class="shloka-item">ব্রহ্মময়ং তত্ত্বং ভিত্ত্বা মনসি বর্ত্ততে।<br>
+অবশস্যাপি সততং তস্য সিদ্ধির্ন দূরতঃ ॥ ৭</p><p class="shloka-item">যেন যেন হি ভাবেন মনঃ সংযুজ্যতে নৃণাম্।<br>
+তেন তন্ময়তাং যাতি বিশ্বরূপো মণির্যথা ॥ ৮</p><p class="shloka-item">ইষ্টং দ্রব্যং যথা কশ্চিৎ প্রনষ্টমপি চিন্তয়েৎ।<br>
+তদ্বৎ সুসূক্ষ্মমোঙ্কারং প্রনষ্টমিব চিন্তয়েৎ ॥ ৯</p><p class="shloka-item">গুরুবচননিযুক্তা জ্ঞানবিজ্ঞানতৃপ্তাঃ<br>
+কলিকলুষবিমুক্তাঃ সর্ব্বধর্ম্মানুরক্তাঃ।<br>
+বিবিধগুণমহান্তং শঙ্করং চানুরক্তাঃ<br>
+প্রণবনিয়তচিত্তাস্তে কৃতার্থা দ্বিজেন্দ্রাঃ ॥ ১০</p></div></div>
+<div class="colophon"><strong>ইতি সনৎকুমারীয়ে যোগেঽষ্টমঃ পরিচ্ছেদঃ ॥</strong></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>সর্ব্বদা একাগ্র প্রণিধান এবং অপ্রমাদ সহকারে যোগানুষ্ঠান করিলে যোগদ্বারদর্শন হয়। যোগদ্বার পরম গুহ্য, সর্ব্বপাপপ্রণাশন, অনুপম পবিত্র; আত্মনিশ্চয় যাহাদের হয় নাই, তাহারা যোগদ্বার দেখিতে অসমর্থ। দেবগণ (জ্ঞানীগণ) ইহা দেখিতে পান; কামভোগে ব্যগ্র এবং বহুপাপসঞ্চয়ী মনুষ্য বা তির্য্যগ্‌জাতি যোগদ্বারদর্শনে সমর্থ নহে। দৃঢ়ব্রত যতিগণ যুক্তাত্মা হইয়া যোগদ্বারে ওঙ্কার-রথারোহণে পরমগতি প্রাপ্ত হন। যোগদ্বার দিয়া যাঁহারা নিষ্ক্রান্ত হন, শিবপ্রসাদে তাঁহাদিগের প্রত্যাবৃত্তি-বর্জ্জিত স্থান প্রাপ্তি হয়। যোগী ব্যক্তির গমন ঈপ্সিত পথেই হইয়া থাকে; ব্রহ্মতত্ত্ব তাঁহার ঐশ্বর্য্যের সাধক হন। অতি জটিল ব্রহ্মস্বরূপ সূত্র জটিলতাশূন্য হইয়া যাঁহার মনে বিরাজমান, তাঁহার সিদ্ধি অনুবর্ত্তিনী। যে বস্তু স্পর্শমণিস্পৃষ্ট হয় তাহাই মণিস্বরূপ হয়, তদ্রূপ মনুষ্যগণের চিত্ত যেভাবে আক্রান্ত হয়, তন্ময়ত্বলাভই তাহার ঘটিয়া থাকে। যেমন কোন ব্যক্তি দ্রব্য সম্মুখে থাকিতেও চিত্তবিভ্রমবশতঃ যেন তাহা হারাইয়া গিয়াছে—এই ভাবে চিন্তা করে, তদ্রূপ অতিসূক্ষ্ম সেই প্রণবকে নষ্ট ধনের ন্যায় চিন্তা করিবে। যে সকল ব্রাহ্মণ গুরুবচনরত, জ্ঞান-বিজ্ঞানে পরিতৃপ্ত, কলিকলুষবিমুক্ত, সর্ব্বধর্ম্মে অনুরক্ত, প্রণবপরায়ণচিত্ত হইয়া বিবিধ গুণসম্পন্ন শিবের অনুরক্ত হন, তাঁহারা কৃতার্থ হন। ১–১০। অষ্টম পরিচ্ছেদ সমাপ্ত।</p></div></div>
+</div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ৫৭–৫৯ — যোগঃ : নবমঃ ও দশমঃ পরিচ্ছেদঃ</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><div class="speaker">নবমঃ পরিচ্ছেদঃ।</div><p class="shloka-item">চিত্তোৎপত্তৌ ন চোৎপত্তির্ন চ চিত্তক্ষয়ে ক্ষয়ঃ।<br>
+অনাদিমধ্যপর্য্যন্তঃ সর্ব্বব্যাপী মহেশ্বরঃ ॥ ১</p><p class="shloka-item">ভাবোৎপত্তৌ তয়োঃ সর্গং অন্তঃকরণপূর্ব্বকম্।<br>
+ভাবাভাবৌ তয়োরেকনিয়োগ উভয়োরপি ॥ ২</p><p class="shloka-item">ন দীর্ঘো ন চাসৌ হ্রস্বো ন প্লুতশ্চ মহেশ্বরঃ।<br>
+ধ্যানকালে নিমিত্তং হি সর্ব্বধা হ্যুপচর্য্যতে।<br>
+শব্দতত্ত্বে চ ভাবে চ সংজ্ঞায়ামক্ষরেষু চ ॥ ৩</p><p class="shloka-item">পঞ্চস্বর্থেষু সততমোঙ্কারমিতি নির্দ্দিশেৎ।<br>
+তত্ত্বং চিন্তাভিসম্বদ্ধং চিন্তা মনসি বর্ত্ততে ॥ ৪</p><p class="shloka-item">মনঃ ক্ষেত্রজ্ঞসংযুক্তং স্বশরীরে ব্যবস্থিতম্।<br>
+শব্দঃ স্পর্শস্তথা রূপং রসো গন্ধস্তথৈব চ।<br>
+সম্প্রাপ্তো নোপলভ্যেত এতদ্যুক্তস্য লক্ষণম্ ॥ ৫</p><p class="shloka-item">সুখং দুঃখঞ্চ মোক্ষঞ্চ স্বশরীরেণ বিন্দতি।<br>
+শীতোষ্ণং নাভিজানাতি এতদ্যুক্তস্য লক্ষণম্ ॥ ৬</p><p class="shloka-item">শঙ্খদুন্দুভিনির্ঘোষৈর্ব্বিবিধৈর্গীতবাদিতৈঃ।<br>
+ক্রিয়মাণৈর্ন বুধ্যেত এতদ্যুক্তস্য লক্ষণম্ ॥ ৭</p><p class="shloka-item">যোগকর্ম্মাণি যুক্তস্য বিশেষাদ্বিঘ্নকারকাঃ।<br>
+উপসর্গাঃ প্রবর্ত্তন্তে তান্ জিত্বা প্রাপ্যতে সুখম্ ॥ ৮</p><p class="shloka-item">উপসর্গেঽপি (ক) সৃষ্টস্য নৈব সিদ্ধির্ন সাধনম্।<br>
+তস্মাদ্বিঘ্নাঃ সদা হেয়াঃ শাস্ত্রদৃষ্টেন কর্ম্মণা ॥ ৯</p><p class="shloka-item">প্রতিভা শ্রবণঞ্চৈব বেদনং স্পর্শনং তথা।<br>
+ভ্রমো মোহস্তথাবর্ত্ত উপসর্গাঃ প্রকীর্ত্তিতাঃ ॥ ১০</p><p class="shloka-item">ব্যপগতকলুষাণাং নিত্যস্নানোদকানাং<br>
+শিবমতিপরমার্থো জপ্যভৈক্ষ্যব্রতানাম্।<br>
+গুরুবচনরতানাং নিত্যধর্ম্মোদ্যতানাং<br>
+দরশনমপি পুণ্যং যোগমার্গস্থিতানাম্ ॥ ১১</p></div></div>
+<div class="colophon"><strong>ইতি সনৎকুমারীয়ে যোগে নবমঃ পরিচ্ছেদঃ ॥</strong></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>অন্তঃকরণের উৎপত্তিতে আত্মার উৎপত্তি হয় না, অন্তঃকরণের বিনাশে আত্মার বিনাশও হয় না। আত্মা সাক্ষাৎ মহেশ্বর, সর্ব্বব্যাপী, অনাদি, অনন্ত এবং অমধ্য। ঈশ্বর এবং পুরুষনিমিত্তক ভাবসৃষ্টিতে প্রথমে অন্তঃকরণের সৃষ্টি হয়। ভাবসৃষ্টিই হউক আর অভাবসৃষ্টিই হউক, ঈশ্বর এবং পুরুষই তাহাতে নিমিত্ত। বস্তুতঃ আত্মা দীর্ঘ নহেন, হ্রস্ব নহেন, প্লুত নহেন; ধ্যানের জন্য তাঁহার ওঙ্কারভাব কল্পনা করা গিয়াছে। সেই আত্মাকে শব্দতত্ত্বে, ভাবে, সংজ্ঞায় ও অক্ষরে পঞ্চার্থময় ওঙ্কার বলিয়া নির্দ্দিষ্ট করিবে। তত্ত্বচিন্তার সহিত সম্মিলিত চিন্তা মনের ধর্ম্ম; মন স্বীয় শরীরে অবস্থিত। শব্দ, স্পর্শ, রূপ, রস এবং গন্ধ ইন্দ্রিয়গোচর হইলেও যাঁহার জ্ঞেয় না হয়, তিনি যোগী—ঐটাই যোগীর লক্ষণ। আপনার শারীরিক সুখ-দুঃখ, বন্ধ-মুক্তি, শীতোষ্ণ জানিতে না পারা যোগীর লক্ষণ। ১–৬।</p><p>শঙ্খধ্বনি, দুন্দুভিনির্ঘোষ এবং গীতবাদ্যধ্বনি করিলেও বাহ্যজ্ঞান না হওয়া যোগীর লক্ষণ। যোগকর্ম্মে তৎপর হইলে বিঘ্নকারক বিশেষ উপসর্গ উপস্থিত হয়; উপসর্গ জয় করিতে পারিলে সুখলাভ হইয়া থাকে। উপসর্গ পরাজিত না হইলে পরম সিদ্ধি বা প্রকৃত সাধনা কিছুই হয় না; অতএব শাস্ত্রদৃষ্ট কর্ম্ম দ্বারা উপসর্গ বা বিঘ্ন দূর করা উচিত। অলৌকিক প্রতিভা, অপূর্ব্ব এবং ত্রৈকালিক শব্দশ্রবণ, অপূর্ব্ব জ্ঞান, আশ্চর্য্য স্পর্শ, ভ্রম, মোহ এবং বিক্ষেপ প্রভৃতি উপসর্গ বলিয়া কথিত আছে। কলুষবিহীন, নিত্যস্নায়ী, গুরুবচনরত, সতত ধর্ম্মশীল, ভিক্ষাচরণ, জপ-হোমানুষ্ঠানে তৎপর, শিবপরায়ণ, পরমার্থনিষ্ঠ যোগপথস্থিত ব্যক্তিগণের দর্শনলাভও পুণ্যজনক। ৭–১১। নবম পরিচ্ছেদ সমাপ্ত।</p></div></div>
+<div class="footnotes"><strong>পাঠান্তর:</strong> (ক) উপসর্গায় ইতি পাঠান্তরম্।</div>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><div class="speaker">দশমঃ পরিচ্ছেদঃ।</div><p class="shloka-item">ধারণাং সম্প্রবক্ষ্যামি কর্ত্তব্যা যা প্রযত্নতঃ।<br>
+মনসো হৃদ্যবস্থানাদ্ ধারণেত্যভিধীয়তে ॥ ১</p><p class="shloka-item">যথা চক্ষুঃপ্রকাশেন দ্রষ্টা রূপাণি পশ্যতি।<br>
+তদ্বৎ সুসূক্ষ্মযোগেন পুরুষস্তত্ত্বানি পশ্যতি ॥ ২</p><p class="shloka-item">নির্ম্মলত্বাদ্যথাদর্শে প্রতিবিম্বানি পশ্যতি।<br>
+তদ্বদ্বিশুদ্ধে মনসি নিষ্কলং ব্রহ্ম পশ্যতি ॥ ৩</p><p class="shloka-item">যথা জ্ঞানপ্রকাশেন সুসূক্ষ্মার্থান্ প্রপশ্যতি।<br>
+তদ্বৎ সুসূক্ষ্মমোঙ্কারং প্রণিধানেন পশ্যতি ॥ ৪</p><p class="shloka-item">নির্গুণং মনসা গ্রাহ্যমনৌপম্যং মহাদ্যুতিম্।<br>
+প্রধানপুরুষেশানং সর্ব্বভূতপতিং শিবম্ ॥ ৫</p><p class="shloka-item">স্থিতং স্থিতেন মনসা শুদ্ধং শুদ্ধেন চেতসা।<br>
+পরাপরস্বরূপেণ তৎসূক্ষ্মমুপলক্ষয়েৎ ॥ ৬</p><p class="shloka-item">তচ্চিত্তস্তন্ময়ো যুক্তস্তন্নিষ্ঠস্তৎপরায়ণঃ।<br>
+দোষৈর্যোগাগ্নিনির্দ্দগ্ধৈঃ শিবং পশ্যতি শাশ্বতম্ ॥ ৭</p><p class="shloka-item">অনুৎপাদ্যং সর্ব্বগতং সর্ব্বজ্ঞং সর্ব্বকারণম্।<br>
+অক্ষতৈশ্বর্য্যসম্পন্নং (ক) দেবমেকং মহেশ্বরম্ ॥ ৮</p><p class="shloka-item">যং দৃষ্ট্বা লভতে সিদ্ধিং সমানগুণলক্ষণম্।<br>
+যং দৃষ্ট্বা জন্মমোহাভ্যাং নৈব সংযুজ্যতে পুনঃ ॥ ৯</p><p class="shloka-item">এষ সংক্ষেপতো যোগো ব্যাখ্যানে চাস্য বিস্তরঃ।<br>
+ঋষীণামনুকম্পার্থমুদ্ধৃতো মম সূনুনা ॥ ১০</p><p class="shloka-item">প্রাপ্য নারদঃ সিদ্ধো বিদ্যাবিদ্যার্থতত্ত্বতঃ ॥ ১১</p><p class="shloka-item">ইদমমৃতপদং শিবপ্রসাদাৎ প্রবচনমুক্তবান্ সনৎকুমারঃ।<br>
+অনধিগতমপি যঃ করোতি সিদ্ধিং পরমিহ বিন্দতে স রুদ্রতত্ত্বম্ ॥ ১২</p></div></div>
+<div class="colophon"><strong>ইতি সনৎকুমারীয়ে যোগে দশমঃ পরিচ্ছেদঃ ॥</strong><br>
+  <strong>ইত্যাদ্যে দেবীপুরাণে দশমোঽধ্যায়ঃ ॥ ১০ ॥</strong></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>ধারণার কথা বলিতেছি। ধারণা যোগিগণের যত্নসহকারে কর্ত্তব্য। সর্ব্ববিষয় হইতে প্রত্যাহার করিয়া মনকে হৃদয়ে অবস্থাপন করাই ধারণা-পদবাচ্য। চক্ষু যেমন আলোক-সন্নিধানে রূপসকল দর্শন করে, নির্ম্মল দর্পণে যেমন প্রতিবিম্ব দৃষ্ট হয় এবং জ্ঞানপ্রকাশে যেমন অতিসূক্ষ্ম তত্ত্ব বোধগম্য হয়, তদ্রূপ প্রণিধানবলে বিশুদ্ধ মনে অতিসূক্ষ্ম ওঙ্কার ও নিষ্কল ব্রহ্মকে দর্শন করা যায়। নির্গুণ, মনোগ্রাহ্য, অনুপম জ্যোতির্ম্ময়, প্রকৃতি-পুরুষেরও ঈশ্বর, সর্ব্বভূতেশ্বর, সর্ব্বত্র স্থির, নির্ম্মল সূক্ষ্মতত্ত্ব শিবকে স্থির এবং বিশুদ্ধ চিত্ত দ্বারা কার্য্যকারণরূপে অবলোকন করিবে। শিবনিমগ্নচেতা, শিবময়, শিবনিষ্ঠ, শিবপরায়ণ, শিবযোগী ব্যক্তি যোগানলে দগ্ধদোষ হইয়া অনাদি, সর্ব্বগত, সর্ব্বজ্ঞ, সর্ব্বকারণ, অক্ষতৈশ্বর্য্যসম্পন্ন একদেব মহেশ্বর সনাতন শিবকে অবলোকন করিতে সমর্থ হন। তাঁহাকে দর্শন করিলে তাঁহার স্বরূপপ্রাপ্তি বা তাঁহার তুল্যতা প্রাপ্তিরূপ সিদ্ধিলাভ হয়; তাঁহাকে দেখিলে পুনর্জ্জন্ম হয় না বা মোহের বশীভূত হইতে হয় না। ইহাই সংক্ষিপ্ত যোগ, ইহার ব্যাখ্যা বিস্তর। ঋষিগণের প্রতি দয়া করিয়া আমার পুত্র সনৎকুমার এই তত্ত্ব উদ্ভাবন করেন; নারদ এই যোগবলে বিদ্যাসিদ্ধি লাভ করেন। সনৎকুমার শিবপ্রসাদে এই অমৃতোপম যোগ-প্রবচন কীর্ত্তন করেন; যোগানুষ্ঠান না করিয়াও যে ইহা অবগত হয়, তাহারও সিদ্ধি এবং রুদ্রতত্ত্বলাভ হয়। ১–১২।</p></div></div>
+<div class="footnotes"><strong>পাঠান্তর:</strong> (ক) অকৃতৈশ্বর্য্যসম্পন্নম্ ইতি পাঠান্তরম্।</div>
+<div class="colophon"><strong>দশম পরিচ্ছেদ ও যোগশাস্ত্র সম্পূর্ণ — দশম অধ্যায় সমাপ্ত ॥ ১০ ॥</strong></div>
+</div><nav class="ch-nav"><a href="adhyay-09.html">← নবমোঽধ্যায়ঃ।</a><a href="./">সূচীপত্র</a><a href="adhyay-11.html">একাদশোঽধ্যায়ঃ। →</a></nav></section>
+</main>
+<script>
+let fs=15;try{fs=parseInt(localStorage.getItem('gp_fs'))||15}catch(e){}
+function apply(){document.documentElement.style.setProperty('--base-size',fs+'px')}
+function changeFontSize(d){fs=Math.max(12,Math.min(22,fs+d));apply();try{localStorage.setItem('gp_fs',fs)}catch(e){}}
+function setLayout(m){document.body.classList.remove('two-col','one-col');document.body.classList.add(m);
+document.getElementById('btnTwoCol').classList.toggle('btn-active',m==='two-col');document.getElementById('btnOneCol').classList.toggle('btn-active',m==='one-col');
+try{localStorage.setItem('gp_layout',m)}catch(e){}}
+apply();try{const l=localStorage.getItem('gp_layout');if(l)setLayout(l)}catch(e){}
+</script>
+</body></html>

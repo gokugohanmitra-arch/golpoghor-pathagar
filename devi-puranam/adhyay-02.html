@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>দ্বিতীয়োঽধ্যায়ঃ। — দেবীপুরাণম্ | গল্পঘর পাঠাগার</title>
+<meta name="description" content="দেবীপুরাণম্ — মূল সংস্কৃত শ্লোক ও শুদ্ধ বঙ্গানুবাদ, গল্পঘর পাঠাগারে অনলাইনে পড়ুন।">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Noto+Serif+Bengali:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+    :root {
+      --ink: #1a1614;
+      --muted: #574e47;
+      --paper: #fffdf9;
+      --border: #d6cbb9;
+      --accent: #8b1e24;
+      --accent-soft: #fdf2f2;
+      --base-size: 15px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #e7e2d8;
+      color: var(--ink);
+      font-family: 'Noto Serif Bengali', Georgia, serif;
+      font-size: var(--base-size);
+      line-height: 1.78;
+    }
+
+    /* Top Control Toolbar (Hidden in Print / PDF) */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #1f1b18;
+      color: #fff;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+      font-family: 'Hind Siliguri', sans-serif;
+    }
+
+    .toolbar-brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .toolbar-brand strong {
+      font-size: 16px;
+      color: #fcd34d;
+    }
+
+    .toolbar-brand span {
+      font-size: 12px;
+      color: #d6d3d1;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: 'Hind Siliguri', sans-serif;
+      border: 1px solid #44403c;
+      background: #292524;
+      color: #fafaf9;
+      padding: 7px 13px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    a.btn { text-decoration: none; display: inline-block; }
+    .btn:hover {
+      background: #44403c;
+    }
+
+    .btn-primary {
+      background: #b91c1c;
+      border-color: #dc2626;
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #991b1b;
+    }
+
+    .btn-active {
+      background: #d97706;
+      border-color: #f59e0b;
+      color: #1c1917;
+    }
+
+    /* Main Book Sheet Container */
+    .book-container {
+      max-width: 210mm;
+      margin: 24px auto 48px;
+      padding: 0 12px;
+    }
+
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+      padding: 20mm 18mm;
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    /* Decorative Classic Bengali Book Title Page */
+    .title-page {
+      min-height: 255mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+      border: 4px double var(--accent);
+      padding: 24mm 16mm;
+      background: radial-gradient(circle at center, #fffef9 60%, #faf3e5 100%);
+    }
+
+    .title-ornament {
+      color: var(--accent);
+      font-size: 20px;
+      letter-spacing: 6px;
+      margin-bottom: 8px;
+    }
+
+    .main-title {
+      font-size: 46px;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 10px 0 8px;
+      line-height: 1.25;
+    }
+
+    .sub-author {
+      font-size: 22px;
+      font-weight: 600;
+      color: #292524;
+      margin: 6px 0;
+    }
+
+    .edition-pill {
+      display: inline-block;
+      margin: 14px auto;
+      padding: 5px 22px;
+      border-top: 1.5px solid var(--accent);
+      border-bottom: 1.5px solid var(--accent);
+      font-size: 17px;
+      font-weight: 600;
+      color: #44403c;
+    }
+
+    .editor-block {
+      margin: 26px 0;
+      font-size: 18px;
+      line-height: 1.9;
+    }
+
+    .editor-name {
+      font-size: 24px;
+      font-weight: 700;
+      color: #1c1917;
+    }
+
+    .publisher-block {
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+      font-size: 15px;
+      color: #44403c;
+      line-height: 1.85;
+    }
+
+    /* Section Headings */
+    .section-heading {
+      text-align: center;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 0 0 18px;
+      padding-bottom: 8px;
+      border-bottom: 2px double var(--border);
+    }
+
+    .chapter-banner {
+      text-align: center;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    .chapter-banner .book-name {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 0;
+    }
+
+    .chapter-banner .chapter-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: #292524;
+      margin: 4px 0 0;
+    }
+
+    .running-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      border-bottom: 1px solid #e7e0d4;
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+      font-family: 'Hind Siliguri', sans-serif;
+    }
+
+    .prose p {
+      text-align: justify;
+      text-indent: 24px;
+      margin: 0 0 12px;
+    }
+
+    .signature {
+      text-align: right;
+      font-weight: 700;
+      margin-top: 20px;
+      font-size: 16px;
+    }
+
+    /* Table of Contents */
+    .toc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .toc-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      line-height: 1.48;
+    }
+
+    .toc-table th {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--border);
+      padding: 5px 6px;
+      text-align: left;
+      font-family: 'Hind Siliguri', sans-serif;
+    }
+
+    .toc-table td {
+      border: 1px solid #e5ddd0;
+      padding: 3.5px 6px;
+      vertical-align: top;
+    }
+
+    .toc-table td.ch-col {
+      white-space: nowrap;
+      font-weight: 700;
+      color: #3f3630;
+      width: 58px;
+    }
+
+    .toc-table td.pg-col {
+      text-align: right;
+      white-space: nowrap;
+      font-weight: 600;
+      color: var(--accent);
+      width: 38px;
+    }
+
+    /* Shloka & Translation Blocks */
+    .mangalacharan {
+      text-align: center;
+      background: #faf6ee;
+      border: 1px solid #e2d7c3;
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-weight: 600;
+      color: #3b1719;
+    }
+
+    .page-block {
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .page-block:last-child {
+      border-bottom: none;
+    }
+
+    .orig-page-badge {
+      display: inline-block;
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #f3c6c6;
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .shloka-section {
+      background: #fbf8f1;
+      border-left: 3px solid var(--accent);
+      padding: 12px 16px;
+      margin-bottom: 12px;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .shloka-label, .anubad-label {
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .anubad-label {
+      color: #1e3a5f;
+    }
+
+    .ch-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-family:"Hind Siliguri",sans-serif;font-size:14px;font-weight:600;margin:0 0 18px;padding:8px 0;border-bottom:1px solid var(--border)}
+.ch-nav+.chapter-banner{margin-top:6px}
+.sheet>.ch-nav:last-child{border-bottom:0;border-top:1px solid var(--border);margin:18px 0 0}
+.ch-nav a{color:var(--accent);text-decoration:none}.ch-nav a:hover{text-decoration:underline}.ch-nav .soon{color:var(--muted);font-weight:500}
+a.btn{text-decoration:none;display:inline-block}
+.toc-table a{color:var(--accent);text-decoration:none}.toc-table tr.na td{color:#a8a29e}.toc-note{text-align:center;color:var(--muted);font-family:"Hind Siliguri",sans-serif;font-size:14px}
+.read-btn{display:inline-block;background:#b91c1c;color:#fff;text-decoration:none;font-weight:700;padding:10px 22px;border-radius:8px;font-family:"Hind Siliguri",sans-serif}
+hr.dbl{border:0;border-top:2px double var(--border);margin:34px 0 28px}
+p.plain{text-align:justify}
+.two-col .shloka-body {
+      column-count: 2;
+      column-gap: 24px;
+      column-rule: 1px solid #e5dccb;
+    }
+
+    .two-col .anubad-body {
+      column-count: 2;
+      column-gap: 24px;
+      column-rule: 1px solid #e5dccb;
+    }
+
+    .shloka-item {
+      margin: 0 0 8px;
+      break-inside: avoid;
+      font-size: 0.96em;
+    }
+
+    .speaker {
+      font-weight: 700;
+      color: var(--accent);
+      margin: 10px 0 6px;
+      text-align: center;
+      break-after: avoid;
+    }
+
+    .anubad-section {
+      padding: 6px 4px;
+    }
+
+    .anubad-body p {
+      text-align: justify;
+      margin: 0 0 10px;
+    }
+
+    .footnotes {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px solid #e2d9cb;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .colophon {
+      text-align: center;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 18px 0 6px;
+      font-size: 16px;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1c1917;
+      color: #fef3c7;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+      z-index: 200;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .toast.show {
+      opacity: 1;
+    }
+
+    @media (max-width: 720px) {
+      .sheet {
+        padding: 20px 14px;
+      }
+      .title-page {
+        min-height: auto;
+        padding: 32px 16px;
+      }
+      .toc-grid {
+        grid-template-columns: 1fr;
+      }
+      .two-col .shloka-body,
+      .two-col .anubad-body {
+        column-count: 1;
+      }
+    }
+
+    /* Print / Save as Clear Text PDF Styles */
+    @page {
+      size: A4 portrait;
+      margin: 14mm 14mm 16mm 14mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+      }
+      .toolbar, .toast {
+        display: none !important;
+      }
+      .book-container {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+      }
+      .sheet {
+        box-shadow: none !important;
+        border: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        page-break-after: always;
+        break-after: page;
+      }
+      .sheet:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+      .title-page {
+        min-height: 255mm;
+        padding: 22mm 14mm !important;
+      }
+      .shloka-section {
+        background: #faf8f4 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  
+@media print{.ch-nav{display:none!important}}
+.mantra-block{background:#fbf8f1;border:1px solid #e2d7c3;border-radius:6px;padding:12px 16px;margin:0 0 12px}.mantra-block p{margin:0 0 6px}
+</style>
+</head>
+<body class="two-col">
+<div class="toolbar">
+  <div class="toolbar-brand"><strong>📖 দেবীপুরাণম্ — দ্বিতীয়োঽধ্যায়ঃ।</strong><span>দেবীপুরাণম্ • মূল শ্লোক ও বঙ্গানুবাদ</span></div>
+  <div class="toolbar-actions">
+    <a class="btn" href="/pathagar/">← পাঠাগার</a>
+    <a class="btn" href="./">📑 সূচীপত্র</a>
+    <button class="btn btn-active" id="btnTwoCol" onclick="setLayout('two-col')">২-কলাম</button>
+    <button class="btn" id="btnOneCol" onclick="setLayout('one-col')">১-কলাম</button>
+    <button class="btn" onclick="changeFontSize(-1)">A−</button>
+    <button class="btn" onclick="changeFontSize(1)">A+</button>
+    <button class="btn btn-primary" onclick="window.print()">📄 PDF</button>
+  </div>
+</div>
+<main class="book-container" id="bookRoot">
+<section class="sheet"><nav class="ch-nav"><a href="adhyay-01.html">← প্রথমোঽধ্যায়ঃ।</a><a href="./">সূচীপত্র</a><a href="adhyay-03.html">তৃতীয়োঽধ্যায়ঃ। →</a></nav><div class="chapter-banner"><h2 class="book-name">দেবীপুরাণম্।</h2><div class="chapter-name">দ্বিতীয়োঽধ্যায়ঃ।</div></div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ৬ — শ্লোক ১–১০</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><p class="shloka-item">কামিকাং সাধয়িত্বা তু বিদ্যাং সর্ব্বার্থসাধনীম্।<br>
+নৃপবাহনমহাত্মা অগস্ত্যস্যাশ্রমং গতঃ ॥ ১</p><p class="shloka-item">যত্র বেদধ্বনিঃ শব্দঃ শ্রূয়তে পুণ্যকর্ম্মণাম্।<br>
+বেদাভ্যাসরতা যত্র ঋষয়ো ধর্ম্মচারিণঃ ॥ ২</p><p class="shloka-item">বিদ্যাবেদকবেত্তারো যত্র সিদ্ধা হ্যনেকশঃ।<br>
+বিমুক্তা দুস্ত্যজৈর্দোষৈর্যত্র তিষ্ঠন্তি জন্তবঃ ॥ ৩</p><p class="shloka-item">যত্র রোগভয়ং নাস্তি যত্র প্রীতিরনুত্তমা।<br>
+যত্র মাতঙ্গসিংহানামেকত্রৈবাভবদ্ গৃহম্ ॥ ৪</p><p class="shloka-item">অশ্বাশ্চ মহিষৈর্যত্র ক্রীড়ন্তে সহিতাঃ সদা।<br>
+বিরুদ্ধান্যপি সত্ত্বানি রমন্তে একতঃ সদা ॥ ৫</p><p class="shloka-item">যং সম্প্রাপ্য গতাঃ সর্ব্বে পাপিষ্ঠা অপি সৎক্রিয়াম্।<br>
+ঋষয়ো হ্যপবর্গায় তপস্তেপুর্মুমুক্ষবঃ ॥ ৬</p><p class="shloka-item">সনকঃ সনৎকুমারশ্চ নারদাত্রেয়গৌতমাঃ।<br>
+পুলস্ত্যঃ পুলহো ভানুঃ শঙ্খজাবালিকৌ (ক) মুনী ॥ ৭</p><p class="shloka-item">ভৃগ্বঙ্গিরসবাসিষ্ঠমাণ্ডব্যা ঋষিসত্তমাঃ।<br>
+শাণ্ডিল্যো মহর্ষির্বাহুঃ (খ) অনৈ্যরপি মুনিপুঙ্গবৈঃ ॥ ৮</p><p class="shloka-item">শৌর্য্যধৈর্য্যবলোপেতা জ্ঞানগ্নিদগ্ধকিল্বিষাঃ।<br>
+একভক্তা হ্যভোক্তারো নক্তোপাসনতৎপরাঃ ॥ ৯</p><p class="shloka-item">একান্তরোপবাসাশ্চ ত্রিরাত্রিপঞ্চরাত্র্যদাঃ।<br>
+দশরাত্রভুজশ্চান্যে পক্ষমাসভুজোঽপরে ॥ ১০</p></div></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>মহাত্মা নৃপবাহন, সর্ব্বার্থ-সিদ্ধিদায়িনী কামিকা-বিদ্যা-সাধনে উপযুক্ত হইয়া অগস্ত্যাশ্রমে গমন করিলেন। পুণ্যকর্ম্মা দ্বিজগণের বেদধ্বনি সেই আশ্রমে শ্রুতিগোচর হইল। বেদাভ্যাসপরায়ণ ধর্ম্মচারী অনেক ঋষি এবং বেদজ্ঞ, বিদ্বান্ ও আত্মবিৎ অনেক সিদ্ধ তথায় অবস্থিত। দুস্ত্যজ দোষ, ক্রোধ, লোভ সেই স্থানের প্রাণিগণের নাই। তথায় রোগভয় নাই; পরস্পরে অতি উত্তম প্রীতি। তথায় হস্তী এবং সিংহের একত্র বাস; অশ্বগণ মহিষের সহিত সর্ব্বদা ক্রীড়া করিতেছে। পরস্পর-বৈরী প্রাণিগণ তথায় সতত একত্র বাস করিতেছে; পাপী ব্যক্তিগণও সেই আশ্রমে গিয়া সৎকার্য্যের অনুষ্ঠান করিতেছে। মুমুক্ষু ঋষিগণ তথায় মুক্তির উদ্দেশে তপস্যা করিতেছেন। ১–৬।</p><p>সনক, সনৎকুমার, নারদ, আত্রেয়, গৌতম, পুলস্ত্য, পুলহ, ভানু, শঙ্খ, জাবালি, বিশ্বামিত্র, ভৃগু, অঙ্গিরা, বসিষ্ঠ, মাণ্ডব্য, শাণ্ডিল্য ও বাহু—এই সকল মহর্ষি এবং অন্যান্য মুনিপুঙ্গব তথায় অবস্থিত। ইঁহারা সকলেই সত্যবীর, যোগবল-সম্পন্ন; জ্ঞানাগ্নি দ্বারা ইঁহাদের পাপতৃণ দগ্ধ হইয়া গিয়াছে। অনেক ঋষি একাহারী, অনাহারী, নক্তভোজী এবং একান্তরোপবাসী; অনেকের ত্রিরাত্রান্তে ভোজন, অনেকের পঞ্চরাত্রান্তে ভোজন এবং</p></div></div>
+<div class="footnotes"><strong>পাঠান্তর:</strong> (ক) শঙ্খো জাবালি-পাণিনী ইতি চ পাঠঃ। (খ) বাহুঃ ইতি পাঠান্তরম্।</div>
+</div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ৭ — শ্লোক ১১–২৩</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><p class="shloka-item">ক্ষীরপাঃ ফলমূলাদ্যাঃ কন্দপত্রাশনাঃ পরে।<br>
+সংবৎসরান্তরেকাদা ধাত্রীবিল্বাদিভোজনাঃ ॥ ১১</p><p class="shloka-item">শাকযাবকগোমূত্রগোময়াহারকাঃ পরে।<br>
+স্নানপূজাজপাসক্তা হোমাসক্তা বিমুক্তয়ে ॥ ১২</p><p class="shloka-item">ব্রহ্মবিষ্ণুশিবস্কন্দ-উমাদুর্গাপ্রপূজনে।<br>
+নিরতা যত্র তিষ্ঠন্তি সর্ব্বসিদ্ধিফলপ্রদে ॥ ১৩</p><p class="shloka-item">তত্রাশ্রমপদে রম্যে অগস্ত্যস্তিষ্ঠতে মুনিঃ।<br>
+যেন বাক্যপ্রবন্ধেন বিন্ধ্যাদ্রিঃ সুনিয়ামিতঃ ॥ ১৪</p><p class="shloka-item">রবিমার্গবিঘাতার্থং যঃ সংবর্দ্ধিতুমুদ্যতঃ।<br>
+যস্যোদয়ে ভবেৎ তোয়ং শুদ্ধং স্বচ্ছং সুনির্ম্মলম্ ॥ ১৫</p><p class="shloka-item">প্রদুষ্টং বিষভোগাঙ্গ-মেঘনিষ্যন্দদূষিতম্।<br>
+তস্যাশ্রমং সমাসাদ্য প্রণামং কৃতবান্ নৃপঃ ॥ ১৬</p><p class="shloka-item">মুনীনাং প্রতিপূজা তু আসনার্ঘ্যফলাম্বুভিঃ।<br>
+যথা ঋত্বিগ্গুরুশ্চৈব নৃপ আচার্য্যবান্ধবাঃ ॥ ১৭</p><p class="shloka-item">তপস্বী পূজনীয়ান্তু স্বগৃহমাগতাঃ স্বয়ম্।<br>
+ততো নৃপো মুদা যুক্তঃ পৃচ্ছতে বেদজং বিধিম্ ॥ ১৮</p><div class="speaker">নৃপবাহন উবাচ।</div><p class="shloka-item">ভগবন্ কর্ম্মণা কেন বিদ্যাধরপতির্ভবেৎ।<br>
+ভূতবাধাচলে তস্মিন্নেতদাখ্যাহি মে প্রভো ॥ ১৯</p><div class="speaker">অগস্ত্য উবাচ।</div><p class="shloka-item">শিবেন যা পুরা বিদ্যা বিষ্ণোর্দত্তাথ বিষ্ণুনা।<br>
+পিতামহস্য তেনাপি শক্রস্য প্রতিপাদিতা ॥ ২০</p><p class="shloka-item">যথা বৎস বিধানেন সর্ব্বকামার্থসাধিকা।<br>
+ধর্ম্মদা মোক্ষদা দেবী তথা মে গদতঃ শৃণু ॥ ২১</p><p class="shloka-item">কৃত্বা ক্রতুশতং বিধিবদ্দিবং প্রাপ্তো যদা হরিঃ।<br>
+ব্রহ্মা ঋষিবরৈর্যুক্তো জগাং তদ্দর্শনায় বৈ ॥ ২২</p><p class="shloka-item">শক্রেণ তু সমায়ান্তং দৃষ্ট্বা দেবং পিতামহম্।<br>
+ত্যক্ত্বা সিংহাসনং তূর্ণং দণ্ডবৎ পতিতো ভুবি ॥ ২৩</p></div></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>অনেকের দশরাত্রান্তে ভোজন; অনেকে পক্ষান্তভোজী, মাসান্তভোজী এবং ক্ষীরপায়ী; অনেকে ফল-মূলমাত্রভোজী এবং মূল-পত্রমাত্রভোজী; অনেকে সংবৎসরের পর একবার মাত্র ভোজন করেন; অনেকে হরীতকী, বিল্ব প্রভৃতি ফল মাত্র ভোজন করিয়া থাকেন; অনেকে আবার শাক, সিদ্ধ যবমণ্ড ও গোমূত্র বা গোময় আহার করিয়া থাকেন। স্নান, পূজা, জপে আসক্ত, হোমপরায়ণ এবং মুক্তির উদ্দেশে সর্ব্বসিদ্ধিফলদায়ী ব্রহ্মা, বিষ্ণু, মহেশ্বর, কার্ত্তিকেয়, দুর্গা ও কালীর পূজায় তৎপর হইয়া কত ঋষি তথায় বাস করিতেছেন। ৭–১৩।</p><p>সেই রমণীয় আশ্রমমণ্ডলে মহর্ষি অগস্ত্য আসীন। সূর্য্যের পথরোধ করিবার জন্য উদ্যত বর্দ্ধনশীল বিন্ধ্যপর্ব্বতকে অঙ্গীকারবদ্ধ করিয়া এই অগস্ত্যই নিয়মিত করিয়াছেন। বর্ষার বৃক্ষাদি-বিষ ও সর্পবিষে দূষিত, মেঘনিষ্যন্দে কলুষীকৃত নদীজল এই অগস্ত্যের উদয়ে স্বচ্ছ, শুদ্ধ এবং সর্ব্বদোষরহিত হয়। সেই অগস্ত্যের আশ্রমে গিয়া রাজা নৃপবাহন তাঁহাকে প্রণাম করিলেন; অগস্ত্য তাঁহাকে প্রতিপূজাও করিলেন; আসন, অর্ঘ্য, ফল এবং জল দ্বারাই মুনিগণ প্রতিপূজা করেন। এই হইল নিয়ম যে, যে কোন ব্যক্তি—ঋত্বিক্, গুরু, রাজা, আচার্য্য, বান্ধব কিংবা তপস্বী—স্বেচ্ছাক্রমে বাড়ীতে উপস্থিত হইলেই নিজ সম্পত্তি অনুসারে তাঁহাদিগের পূজা করা সকলেরই কর্ত্তব্য।</p><p>তারপর রাজা নৃপবাহন আনন্দযুক্ত হইয়া পদমালা-বিদ্যা প্রভৃতির কথা অগস্ত্যকে জিজ্ঞাসা করিলেন,—প্রভো! ভূতাদির উপসর্গ যাহা হইতে দূর হয় এবং আকর্ষণ, বশীকরণ, ইচ্ছামত গমন ও ত্রিকালদর্শিত্ব প্রভৃতি সিদ্ধি যাহা হইতে হয়, সেই বিদ্যা আমাকে বলুন। ১৪–১৯। অগস্ত্য কহিলেন, তুমি যে বিদ্যার কথা আমাকে বলিলে, পূর্ব্বকালে শিব বিষ্ণুকে এই বিদ্যা প্রদান করেন; বিষ্ণু ব্রহ্মাকে দেন; তারপর ব্রহ্মা যেরূপে বিধিক্রমে এই সর্ব্বকামার্থসাধিকা ধর্ম্মপ্রদায়িনী মুক্তিদাত্রী বিদ্যা ইন্দ্রকে প্রদান করেন, তাহা আমি বলিতেছি, শ্রবণ কর। যখন ইন্দ্র বিধিবিধানে শত অশ্বমেধ যজ্ঞ করিয়া স্বর্গরাজ্য প্রাপ্ত হন, তখন ঋষিগণ সমভিব্যাহারে ব্রহ্মা তাঁহাকে দর্শন করিবার জন্য যাইলেন। তখন ইন্দ্র দেবদেব পিতামহকে আসিতে</p></div></div>
+</div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ৮ — শ্লোক ২৪–৩৬</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><p class="shloka-item">চরণৌ পূজয়িত্বা স তুতোষ কমলাসনম্।<br>
+স্তোত্রেণানেন নৃপতে প্রজেশং বিশ্বভাবনম্ ॥ ২৪</p><div class="speaker">ইন্দ্র উবাচ।</div><p class="shloka-item">নমস্তে বেদগর্ভায় উৎপত্তিস্থিতিহেতবে।<br>
+সংহারহেতবে দেব ত্রিগুণায় ত্রিমূর্ত্তয়ে ॥ ২৫</p><p class="shloka-item">নির্গুণায় গুণাতীত শিবায় পরমাত্মনে।<br>
+অনাদিরাদিমধ্যান্ত বিশ্বমূর্ত্তে ভবায় চ।<br>
+অদ্য মে সফলং জন্ম ক্রতবঃ ফলদা মম ॥ ২৬</p><p class="shloka-item">ত্বদ্দর্শনেন দেবেশ বিপাপোঽহমসংশয়ম্।<br>
+সর্ব্বকামপ্রদং দেব অমোঘং তব দর্শনম্ ॥ ২৭</p><p class="shloka-item">তথাপি হি সুরশ্রেষ্ঠ তব পাদেঽচলা মতিঃ।<br>
+চ্যবনং ন চ স্বর্গান্মে তথা ত্বং বরদো ভব ॥ ২৮</p><p class="shloka-item">এবমুক্তস্তু ইন্দ্রেণ ব্রহ্মা বিস্ময়মাগতঃ।<br>
+অনেকানি সহস্রাণি মম ভক্তিরতানি চ ॥ ২৯</p><p class="shloka-item">বরদানপ্রহৃষ্টানি বাধয়ন্তি দিবৌকসঃ।<br>
+তদা চ মাং কদা বিন্দ্যাদয়মেব (ক) সুরাধিপঃ ॥ ৩০</p><p class="shloka-item">বিঘ্নতে বরপুষ্টাঙ্গঃ কিংবা ভক্তিরতোঽথবা।<br>
+দ্বিজবংশসমুৎপন্নঃ সুরাণাং পূজনে রতঃ ॥ ৩১</p><p class="shloka-item">ধর্ম্মাত্মা বেদসদ্ভাবভাবকো ন তু বিঘ্নতে।<br>
+এবং মত্বা ততস্তস্য বরদানং হি চিন্ততে ॥ ৩২</p><p class="shloka-item">অস্মাকং শিববিষ্ণোশ্চ শক্তির্বাদ্যা পরাপরাম্।<br>
+বিশ্বরূপাং মহাদেবীং ত্বং যজস্ব সুখাবহাম্ ॥ ৩৩</p><div class="speaker">ইন্দ্র উবাচ।</div><p class="shloka-item">পরা বা অপরা বাথ তথাচৈব পরাপরা।<br>
+কেন বিজ্ঞায়তে দেবী কিংবা সা চ তথোত্তমা ॥ ৩৪</p><p class="shloka-item">ত্বং পরশ্চাপরো দেব তথা চৈব পরাপরঃ।<br>
+পূজ্যো ধ্যেয়শ্চ বন্দ্যশ্চ নান্যং বেদ্মি দ্বিজোত্তম ॥ ৩৫</p><div class="speaker">ব্রহ্মোবাচ।</div><p class="shloka-item">সত্যমেতৎ সুরশ্রেষ্ঠ তথাপি কথয়ামি তে।<br>
+আসীদ্ ঘোরো মহাদৈত্যঃ সর্ব্বদেববিমর্দ্দকঃ ॥ ৩৬</p></div></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>দেখিয়া সত্বর সিংহাসন হইতে উঠিয়া ভূতলে দণ্ডবৎ পতিত হইলেন। ইন্দ্র প্রজাপতি বিশ্বভাবন ব্রহ্মার চরণযুগল পূজা করিয়া বক্ষ্যমাণ স্তব দ্বারা তাঁহার সন্তোষ সাধন করিয়াছিলেন। ২০–২৪। ইন্দ্র বলিলেন,—হে বেদগর্ভ! হে উৎপত্তি-স্থিতি-সংহারকারিন্! আপনি ত্রিগুণময়, ত্রিমূর্ত্তিধারী; হে দেব! আপনাকে নমস্কার। হে কার্য্যকারণরূপিণ্! হে গুণাতীত! আপনি পরমাত্মা শিবস্বরূপী; হে বিশ্বমূর্ত্তে! আপনি জগতের আদি, মধ্য এবং অন্তস্বরূপ, অথচ স্বয়ং অনাদি; হে ভব! আপনাকে নমস্কার করি। হে দেবেশ! আজ আমার জন্ম সফল হইল, যজ্ঞ সফল হইল, আপনার দর্শনমাত্রেই নিশ্চয় আমার সকল পাপ নষ্ট হইয়াছে। হে দেব! আপনার সাক্ষাৎকারলাভ যদিও অমোঘ, যদিও সর্ব্বকামনাপূরক, তথাপি ঔৎসুক্যবশতঃ প্রার্থনা করিতেছি, হে সুরশ্রেষ্ঠ! আপনার চরণে যেন আমার অচলা বুদ্ধি থাকে, আর যেন আমি কখন স্বর্গভ্রষ্ট না হই; এই বর আমাকে দিন।</p><p>ইন্দ্র এই কথা বলিলে, ব্রহ্মা বিস্ময়াপন্ন হইয়া চিন্তা করিতে লাগিলেন,—‘আমার ভক্ত ও বরদানে হৃষ্ট বহুসহস্র ব্যক্তি দেবগণের অনিষ্ট করিয়া থাকে; কিন্তু তখন আমার শরণাপন্ন কৈ তাহারা ত থাকে না; ইনি ইন্দ্র হইয়াও আমার শরণাপন্ন হইলেন! অথবা ইহাই উচিত; কেননা ভক্ত হইলেও বরপ্রাপ্তির পর অপরে বিঘ্ন করে বটে, কিন্তু দ্বিজবংশসম্ভূত, দেবপূজাপরায়ণ, বেদ-সদর্থ-ভাবনারত ধর্ম্মাত্মা ব্যক্তি কাহারও বিঘ্ন করেন না।’ এইরূপ বিবেচনা করিয়া ব্রহ্মা ইন্দ্রকে বর দিবার জন্য চিন্তা করিতে লাগিলেন। অনন্তর ব্রহ্মা বলিলেন,—আমাদিগের, শিব এবং বিষ্ণুর আদিভূতা পরাপর-মিশ্ররূপা মহাদেবী শক্তিকে তুমি সুখের জন্য পূজা কর। ইন্দ্র বলিলেন—হে ব্রহ্মন্! আমি পরা, অপরা বা পরাপরা কিছুই জানি না; আপনা ব্যতীত পূজনীয় এবং ধ্যেয় আর যে কেহ আছেন, তাহাও জানি না। ব্রহ্মা বলিলেন,—হে সুরশ্রেষ্ঠ!</p></div></div>
+<div class="footnotes"><strong>পাঠান্তর:</strong> (ক) তথা চ মাং কদাচিৎ স্যাদয়মেব ইতি পাঠান্তরম্।</div>
+</div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ৯ — শ্লোক ৩৭–৪৯</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><p class="shloka-item">বিদ্যাবাংস্তপবাংশ্চৈব বলবান্ বুদ্ধিশাস্ত্রবান্ (ক)।<br>
+মহাপদাতিসম্পন্নঃ কোট্যযুতগজান্বিতঃ ॥ ৩৭</p><p class="shloka-item">তস্যাজ্ঞাবর্ত্তিনঃ সর্ব্বে স চ সর্ব্বেষু ভাবিতঃ।<br>
+তেন আরাধিতঃ পূর্ব্বং নৃপ দেবো জনার্দ্দনঃ ॥ ৩৮</p><p class="shloka-item">প্রভূতেনৈব কালেন তুষ্টস্তস্য খগাসনঃ।<br>
+প্রযচ্ছতি বরং তুষ্টঃ পৃথিব্যামেকরাড্‌ ভব ॥ ৩৯</p><p class="shloka-item">ন তং গৃহ্ণাতি দৈত্যেন্দ্রো ভূয়ো ভূয়োঽনুতোষতি।<br>
+পরমষ্টাঙ্গদেবস্য ভক্তিমেকান্ত যাচতে ॥ ৪০</p><p class="shloka-item">তথাপি কৃপয়াবিষ্টঃ পীতবাসাঃ সুরাধিপঃ।<br>
+প্রদদৌ তস্য দৈত্যস্য যথেপ্সিতবরং নৃপ ॥ ৪১</p><p class="shloka-item">অজেয়ো দিব্সঙ্ঘস্য মম তুল্যপরাক্রমঃ (খ)।<br>
+স্বর্গভূসপ্তপাতালান্ ভুঙ্‌ক্ষ্ব ত্বং তপসোৎকটঃ ॥ ৪২</p><p class="shloka-item">ততঃ প্রণম্য ভক্ত্যাসৌ লব্ধ্বা চ বরমুত্তমম্।<br>
+স্তবেন স্তৌতি তং বিষ্ণুং কৃতার্থো বরপালনে ॥ ৪৩</p><div class="speaker">ঘোর উবাচ।</div><p class="shloka-item">নমস্তে পীতবাসায় অজিতায় পরায় চ।<br>
+শঙ্খচক্রগদাধারি-বনমালাধরায় চ ॥ ৪৪</p><p class="shloka-item">ঈপ্সিতার্থপ্রদানায় সর্ব্বদেবস্তুতায় চ।<br>
+বেদবেদাঙ্গভাবায় বেদগর্ভায় বৈ নমঃ ॥ ৪৫</p><p class="shloka-item">লক্ষ্মীনিবাস দেবেশ ত্রাহি মাং ভবসাগরাৎ (গ)।<br>
+অনেকানেকরূপায় বহুরূপরতায় চ ॥ ৪৬</p><p class="shloka-item">বিশ্বরূপস্বরূপায় অহৃতায় হৃতায় চ।<br>
+তেজোধাম মহাতেজঃ সর্ব্বদেবোত্তমায় চ ॥ ৪৭</p><p class="shloka-item">অব্যক্তব্যক্তসদ্ভাব-ভাবাভাববতায় চ।<br>
+সর্ব্বান্ন বেদ্মি দেবেশ গুণাংস্তে মধুসূদন ॥ ৪৮</p><p class="shloka-item">আর্ত্তস্য মে সুদীনস্য দয়াং ত্বং কুরু কেশব।<br>
+এবমুক্তো হরিস্তুষ্টো ভুঞ্জ স্বর্গং যথেচ্ছয়া ॥ ৪৯</p></div></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>ইহা সত্য বটে; কিন্তু আমি তাহা তোমাকে বলিতেছি। ঘোর নামে এক সর্ব্বদেববিমর্দ্দন মহাদৈত্য ছিল। বিদ্যা, তপস্যা, বলবীর্য্য এবং বুদ্ধি তাহার যথেষ্ট ছিল। ঘোর মহাপদে অধিষ্ঠিত, অতি সম্পন্ন এবং অযুত কোটি হস্তীর অধিকারী ছিল। সকলেই সেই অসুরের আজ্ঞাকারী ছিল, সকলের হৃদয়েই তাহার মূর্ত্তি অঙ্কিত ছিল। রাজন্! ঘোর দৈত্য পূর্ব্বকালে দেবদেব জনার্দ্দনের আরাধনা করিয়াছিল। ২৫–৩৮। বহুকালের পর গরুড়াসন বিষ্ণু তুষ্ট হন। তুষ্ট হইয়া তাহাকে বর দেন,—তুমি পৃথিবীমধ্যে একচ্ছত্র অধীশ্বর হও। দৈত্যরাজ সে বর গ্রহণ করে না, অথচ তাহার একান্ত ভক্তি ভূয়োভূয় ভগবানের তুষ্টি উৎপাদন করিতে লাগিল। তাহার প্রার্থনীয় বর—দেবগণের অজেয় হওয়া। দেবরাজ! ক্রমে সুরশ্রেষ্ঠ ভগবান্ পীতাম্বর দয়াপরবশ হইয়া সেই দৈত্যকে তাহার অভিলষিত বরই প্রদান করিলেন। তিনি বলিলেন,—তুমি তপস্যাপ্রবল, তুমি অমরনিচয়ের অজেয় মহাবলপরাক্রান্ত হইয়া স্বর্গ, মর্ত্ত্য এবং সপ্তপাতাল ভোগ কর। ৩৯–৪২।</p><p>অনন্তর ঘোর দৈত্য উত্তম-বরলাভে কৃতার্থ হইয়া বিষ্ণুকে স্তব করিতে লাগিল,—আপনি পীতাম্বর, অজিত, সর্ব্বশ্রেষ্ঠ; আপনি শঙ্খ-চক্র-গদা-ধারী এবং বনমালী; আপনাকে নমস্কার। আপনি অভীষ্টপ্রদাতা, সর্ব্বদেববন্দিত, বেদ-বেদাঙ্গের প্রতিপাদ্য এবং আপনিই বেদগর্ভ, আপনাকে নমস্কার। হে শ্রীনিবাস! দেবদেব! আমাকে ভবসমুদ্র হইতে নিস্তার করুন। আপনি অনেকানেকরূপী, আপনি নানা পদার্থেই বর্ত্তমান, আপনি বিশ্বরূপ, আপনি সুকৃত এবং সত্যস্বরূপ। আপনি তেজের আধার, মহাতেজাঃ, আপনি সর্ব্বদেবশ্রেষ্ঠ; ব্যক্ত, অব্যক্ত, ভাব, অভাব—সর্ব্বত্রই আপনার সত্তা; আপনাকে নমস্কার। হে দেবদেব মধুসূদন! আপনার গুণাবলী আমি সত্যই অবগত হইতে অসমর্থ। হে কেশব! আমি দীনহীন, কাতর; এই বলিয়া আমার প্রতি দয়া করুন। বিষ্ণুকে এইরূপ স্তব করিলে সন্তুষ্ট হইয়া তিনি পুনরায় বলিলেন,—তুমি</p></div></div>
+<div class="footnotes"><strong>পাঠান্তর:</strong> (ক) সত্ত্ববান্ ইতি পাঠান্তরম্। (খ) মহাবলপরাক্রমঃ ইতি চ পাঠঃ। (গ) ভবনাশন ইতি পাঠান্তরম্।</div>
+</div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ১০ — শ্লোক ৫০–৬৩</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><p class="shloka-item">অবলস্ত্বং শিবে দেব্যামন্যেষামজয়ঃ সদা।<br>
+এবং দত্ত্বা বরং তস্য বিষ্ণুরন্তরধীয়ত ॥ ৫০</p><p class="shloka-item">স চাপ্যসুরশার্দূলো (ক) গতো দ্বীপং কুশাহ্বয়ম্।<br>
+যত্র সা বর্ত্ততে তস্য ভার্য্যা চন্দ্রবতী প্রিয়া ॥ ৫১</p><p class="shloka-item">তমায়ান্তং শ্রুত্বা লব্ধ্বা লাভং মহাচ্যুতম্।<br>
+মহোৎসবন্তু চক্রুস্তে অন্তঃপুরনিবাসিনঃ ॥ ৫২</p><p class="shloka-item">অকালকৌমুদী চৈব পুরদ্বারাণি শোভিরে।<br>
+বিচিত্রচিত্রবস্ত্রৈশ্চ স্বনজৈঃ (খ) জনৈস্তথা ॥ ৫৩</p><p class="shloka-item">রচিতাশ্চক্রদোলাশ্চ ধারাযন্ত্রগৃহাণি চ।<br>
+পুষ্করিণ্যঃ কৃতা হৈমা রাজতাস্তাম্রজাঃ পরাঃ ॥ ৫৪</p><p class="shloka-item">কর্পূরোদকপূর্ণাস্তাঃ কুঙ্কুমেন সুরঞ্জিতাঃ ॥ ৫৫</p><p class="shloka-item">ক্রীড়ন্তে প্রমদাস্তত্র প্রহৃষ্টা যৌবনোৎকটাঃ।<br>
+বিবৃদ্ধশোভয়া চান্যা তদীয়ং সুপুরোত্তমম্ ॥ ৫৬</p><p class="shloka-item">তৎপুরং চন্দ্রশোভন্তু বিরাজতি সুরাধিপ ॥ ৫৭</p><p class="shloka-item">এবংবিধেঽব্রজদ্রাজা দানবেন্দ্রঃ পুরন্দর।<br>
+যত্র চ দ্বিজসংঘাশ্চ বেদোদ্গীরিত-আননাঃ।<br>
+স্ত্রীজনং সুমনোহ্লাদং দধিদূর্ব্বাক্ষতান্বিতম্ ॥ ৫৮</p><p class="shloka-item">শঙ্খদর্পণহস্তঞ্চ বেশ্মান্তমশুভান্তকম্।<br>
+শীতলঃ সুমনোবায়ুর্মেঘাঃ পূর্ব্বদিশোঽনুগাঃ।<br>
+পত্রিণঃ সুসুধারাবাঃ সতেজাশ্চ সদা গ্রহাঃ ॥ ৫৯</p><p class="shloka-item">ফলপুষ্পলতাবৃক্ষ-গতরেণুবিমানিনাঃ।<br>
+তোয়পূর্ণাপগাঃ সর্ব্বাঃ কৃষ্ণাঃ স্বাদুজলোদকাঃ ॥ ৬০</p><p class="shloka-item">দীর্ঘিকাশ্চ অসংখ্যাতাঃ স্বভাবপ্রকৃতিস্থিতাঃ।<br>
+পথি পশ্যন্তি সুহৃদো জয়শব্দং বদন্তি চ ॥ ৬১</p><p class="shloka-item">বন্দিবৃন্দরবোদগারৈঃ পটুভেরীনিনাদিতম্।<br>
+শঙ্খবেণুমৃদঙ্গৈশ্চ পটহৈশ্চ রবাকুলম্ ॥ ৬২</p><p class="shloka-item">কংসকংসালশব্দৈশ্চ মুরজৈঃ কাহলৈস্তথা।<br>
+অনেকবাদ্যবিন্যাসৈঃ স্বর্ভূ পাতালপূরকৈঃ ॥ ৬৩</p></div></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>যথেচ্ছাক্রমে স্বর্গ ভোগ কর। কেবল দেবী শিবার নিকটে তুমি দুর্ব্বল থাকিবে (কেননা তাহাতে আমার প্রভুত্ব নাই), অন্য সকলের অজেয় হইবে। বিষ্ণু তাহাকে এই বর দিয়া অন্তর্হিত হইলেন। ৪৩–৫০।</p><p>সেই দৈত্যশ্রেষ্ঠও কুশদ্বীপে গমন করিল। কুশদ্বীপেই তাহার পত্নী চন্দ্রবতী অবস্থান করিতেছিল। চন্দ্রবতী উৎকৃষ্ট-বরপ্রাপ্ত মহাবল স্বামীর আগমনসংবাদ শ্রবণ করিয়া সমুদায় অন্তঃপুরবাসীদিগের সহিত মহোৎসব আরম্ভ করিলেন। কৌমুদীস্নিগ্ধসমুজ্জ্বল আলোকমালা চতুর্দ্দিকে প্রদীপিত হইল। কৌশেয় প্রভৃতি চিত্রবিচিত্র বসনে এবং আলোকমালায় পুরদ্বার সকল শোভা পাইতে লাগিল। নানাবিধ চক্রদোলা এবং ধারাযন্ত্রগৃহ স্থানে স্থানে প্রস্তুত হইল। স্বর্ণময়, রজতময় এবং তাম্রময় পুষ্করিণী সকল নির্ম্মিত হইল। সেই সমস্ত পুষ্করিণীর জল কর্পূরবাসিত এবং কুঙ্কুমরঞ্জিত; পূর্ণযৌবনমত্তা প্রমদাগণ সহর্ষে তথায় জলক্রীড়া করিতে লাগিল। হে সুরাধিপ! ঘোর দৈত্যের সুন্দর নগরের অধিকতর শোভা বৃদ্ধি হইল; চন্দ্রের ন্যায় শোভাসম্পন্ন হইয়া তাহা দীপ্তি পাইতে লাগিল।</p><p>হে পুরন্দর! দানবাধিপতি রাজা ঘোর এই প্রকার উৎসবময় নগরে প্রবেশ করিলেন। তৎকালে তিনি দেখিলেন, ব্রাহ্মণবৃন্দ বেদোচ্চারণ করিতেছেন। তিনি দেখিলেন, সুলক্ষণা হৃষ্টচিত্তা নির্ম্মলা সধবা স্ত্রীজাতির হস্তে শঙ্খ, দর্পণ এবং দধি দূর্ব্বা ও অক্ষত। কুসুমগন্ধবাহী শীতল বায়ু বহিতে লাগিল। পূর্ব্বদিক্-সঞ্চারী মেঘ সকল দৃষ্টিগোচর হইতে লাগিল। পক্ষিগণ মধুর ধ্বনি করিতে লাগিল। গ্রহগণ তখন উত্তম উত্তম স্থানে ছিলেন। বৃক্ষলতা সকল ফল এবং পুষ্পভারে নম্র হইল, দিঙ্মণ্ডলে ধূলি লেশমাত্র দেখা যায় নাই। ঘোর দেখিলেন, নদী সকল জলপূর্ণ, জল সুস্বাদু; দীর্ঘিকাসমূহ নির্ম্মল, নিথর, ধীর, স্থির। পথে দৈত্যরাজ দেখিলেন, মিত্রগণ জয়ধ্বনি করিতেছে; বন্দী প্রভৃতিরা আনন্দধ্বনি করিতেছে; ভেরী, শঙ্খ, মৃদঙ্গ, পটহ, কাংস্য, কাহল, মুরজ প্রভৃতি বাদ্যধ্বনি হইতেছে;</p></div></div>
+<div class="footnotes"><strong>পাঠান্তর:</strong> (ক) স চাপি দনুশার্দূলঃ ইতি চ পাঠঃ। (খ) অন্তজৈরোষ্ট্রজৈস্তথেতি পাঠান্তরম্।</div>
+</div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ১১ — শ্লোক ৬৪–৭৬</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><p class="shloka-item">এবংবিধপুরে রাজা সুতিথিকরণান্বিতে।<br>
+পূজয়ন্ পৌরবৃন্দাংশ্চ দ্বিজাংশ্চ বিবিধৈর্ধনৈঃ ॥ ৬৪</p><p class="shloka-item">বৃদ্ধানুসম্মতো ভূত্বা স বিবেশাত্মমন্দিরম্।<br>
+তত্র বন্ধুজনৈঃ সর্ব্বৈরাশীর্ভিরভিনন্দিতঃ ॥ ৬৫</p><p class="shloka-item">তেনাপি তেষু সৎকারৈর্যথাবচ্চ ক্রমাগতৈঃ।<br>
+পূজিতা গৃহপালাশ্চ পুরপালাস্তথৈব চ ॥ ৬৬</p><p class="shloka-item">দেবতারাধনে সক্তঃ স তথৈব পুরে স্থিতঃ।<br>
+কৃত্বা নারায়ণীরর্চ্চাং মণিমৌক্তিকভূষিতাম্ ॥ ৬৭</p><p class="shloka-item">বিচিত্রচিত্রবিন্যাসামনৌপম্যাং মনোরমাম্।<br>
+ঈশানভাবগতাং শক্র স পূজয়তি দানবঃ ॥ ৬৮</p><p class="shloka-item">দিনং বিভজ্য চাষ্টাংশং ক্ষপাঞ্চ ঘটিকাদিভিঃ।<br>
+অতন্দ্রিতমনাঃ শক্র ধর্ম্মাদীন্ন হাপয়েৎ ॥ ৬৯</p><p class="shloka-item">ব্রাহ্মে মুহূর্ত্তে তূত্থায় অবশ্যং বিনিবর্ত্ততে।<br>
+ততো বৈ দন্তকাষ্ঠন্তু শুভং কণ্টকবৃক্ষজম্ ॥ ৭০</p><p class="shloka-item">আগমোদ্দিষ্টবিধিনা (ক) ভুক্ত্বাচম্য যথাবিধি।<br>
+ঘৃতে বা দর্পণে বাপি মুখং পশ্যেদ্দদৌ চ গাম্ ॥ ৭১</p><p class="shloka-item">ততঃ সভাং সমাস্থায় পশ্যেৎ কার্য্যাণি কার্য্যিণাম্।<br>
+সমত্রারিস্ত্বভবদদ্বৈধীকৃতধর্ম্মধীঃ ॥ ৭২</p><p class="shloka-item">তত্র আয়ব্যয়ে জ্ঞাত্বা ধর্ম্মকার্য্যঞ্চ সাধুভিঃ।<br>
+স্নাত্বা দেবান্ পিতৄংস্তর্প্য হুত্বা ভুক্ত্বা প্রক্রীড্য সঃ।<br>
+সভামণ্ডপমাস্থায় পশ্যেৎ স্বানি বলানি চ ॥ ৭৩</p><p class="shloka-item">সন্ধ্যাং প্রাপ্য তথা লোকান্ বিসৃজ্য মন্ত্রিভিঃ সহ।<br>
+মন্ত্রয়িত্বা যথান্যায়ং মিত্রোদাসীনশাত্রবান্ ॥ ৭৪</p><p class="shloka-item">বুদ্ধ্যা মণ্ডলযোন্যাদিমষ্টধা দুর্গসঞ্চয়ম্।<br>
+কোষবৃদ্ধিঃ প্রজারক্ষা কণ্টকানাঞ্চ শোধনম্।<br>
+প্রকৃতীনাং বিভাগঞ্চ শেষাঞ্চৈব বিচেষ্টিতম্ (খ)।<br>
+মুক্তো হ্যষ্টাদশৈর্দোষৈঃ কুর্যাদ্রাজ্যং মহাসুরঃ ॥ ৭৫</p><p class="shloka-item">তস্য কালাৎ সমুৎপন্নো বজ্রদণ্ডো মহাসুতঃ ॥ ৭৬</p></div></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>অনেক বাদ্য একত্র বাদিত হওয়াতে স্বর্গ, মর্ত্ত্য, পাতাল বাদ্যরবে পরিপূর্ণ হইতেছিল। রাজা ঘোর এই প্রকার উৎসবপূর্ণ নগরে, শুভ তিথিতে, শুভ করণে, বিবিধ ধন দ্বারা পৌরবৃন্দ এবং দ্বিজগণকে পূজা করিয়া বৃদ্ধগণের অনুমতিক্রমে স্বীয় ভবনে প্রবেশ করিল; তথায় বৃদ্ধগণ সকলেই আশীর্ব্বাদ দ্বারা তাহাকে অভিনন্দন করিলেন। ৫১–৬৫। দানবরাজ ঘোরও পূর্ব্ব প্রথামত গৃহপাল, দ্বারপাল প্রভৃতিকে সৎকারে সম্মানিত করিল। ঘোর ইষ্টদেবতার আরাধনায় তৎপর হইয়াই রাজ্যে অধিষ্ঠিত হইল। হে ইন্দ্র! সেই দানব ঈশান কোণের এক মন্দিরে মণি-মুক্তা-ভূষিত, বিচিত্র আলেখ্যবৎ মনোরম, অতুলনীয় নারায়ণমূর্ত্তি স্থাপন করিয়া পূজা করিতে লাগিল।</p><p>ঘোর দিবসকে অষ্ট ভাগে বিভক্ত এবং ঘটিকাদি দ্বারা রাত্রিকে বিভাগ করিয়া বিভাগানুসারে সতর্কচিত্তে সোদ্যমে ধর্ম্ম-অর্থাদির অনুষ্ঠানে মনোনিবেশ করিল। ব্রাহ্ম মুহূর্ত্তে গাত্রোত্থান করিয়া আবশ্যক কর্ম্ম (শৌচাদি) সমাপন করিত। তারপর কণ্টকি বৃক্ষশাখাসম্ভূত শুভ দন্তকাষ্ঠ দ্বারা বানস্পত্য মন্ত্র পাঠপূর্ব্বক দন্তধাবন করিয়া আচমন করিত। অনন্তর ঘৃত অথবা দর্পণে মুখ দেখিয়া গোদান করিত। তারপর সভায় আসিয়া কার্য্যার্থীদিগের কার্য্য দর্শন করিত। কার্য্যদর্শন সময়ে শত্রুমিত্রে সমভাব দেখাইত, ধর্ম্মবুদ্ধি বিচলিত করিত না, কার্য্যনির্ণয়ে নিপুণ হইত। অনন্তর আয়-ব্যয়ের হিসাব লইয়া সাধুগণের সহিত ধর্ম্মকার্য্য অনুষ্ঠানপূর্ব্বক স্নান, দেব-পিতৃ-তর্পণ, হোম, ভোজন এবং ক্রীড়া যথাক্রমে সম্পাদন করিত। অনন্তর সভায় পুনরায় আসিয়া স্বীয় সৈন্যাদি পর্য্যবেক্ষণপূর্ব্বক সন্ধ্যা হইলে সকলকে বিদায় দিয়া মন্ত্রিগণের সহিত ন্যায়ানুসারে মন্ত্রণা করিত। অনন্তর কে শত্রু, কে মিত্র, কে উদাসীন—এই সব এবং মণ্ডলরাজদিগের বিষয় অবগত হইত। অষ্টবিধ দুর্গসঞ্চয়, ধনবৃদ্ধি, প্রজারক্ষা, ক্ষুদ্রশত্রুদূরীকরণ, প্রকৃতি-বিভাগ, তাহাদিগের কার্য্যের প্রতি তীক্ষ্ণদৃষ্টি—এ সকলই দানবরাজ উত্তমরূপে করিত। মহাসুর অষ্টাদশদোষ বিবর্জিত হইয়া রাজ্য পালন করিতে লাগিল। যথাকালে ঘোর দানবের বজ্রদণ্ড নামে মহাবলশালী পুত্র উৎপন্ন হইল। ৬৬–৭৬।</p></div></div>
+<div class="footnotes"><strong>পাঠান্তর:</strong> (ক) বানস্পত্যেন বিধিনা ভুক্ত্বাচম্য যথাক্রমম্ ইতি চ পাঠঃ। (খ) চিকিৎসক ইতি পাঠান্তরম্।</div>
+</div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ১২ — শ্লোক ৭৭–৯০</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><p class="shloka-item">ততঃ সর্ব্বাং যথান্যায়ং গর্ভাধানাদিকাং ক্রিয়াম্।<br>
+নির্ব্বর্ত্ত্য যোগ্যতাং প্রাপ্তঃ সোঽপি তাতেন পৃষ্টবান্ ॥ ৭৭</p><div class="speaker">বজ্রদণ্ড উবাচ।</div><p class="shloka-item">বিজ্ঞাপয়াম্যহং তাত নাপরাধো মমোপরি।<br>
+কর্ত্তব্যো মম বাক্যেষু গ্রাহ্যমস্মৎসুভাষিতম্ ॥ ৭৮</p><p class="shloka-item">নৃপৈর্দণ্ডবলোপেতৈরন্যরাজ্যজিগীষুভিঃ।<br>
+ভবিতব্যং দনুশ্রেষ্ঠ ন চৈবং ভবতা যথা ॥ ৭৯</p><p class="shloka-item">তস্য তদ্বচনং শ্রুত্বা সুতস্য কৃতবেদিনঃ।<br>
+প্রোবাচ বিহসন্ ঘোরো বাক্যেন সুমহামনাঃ ॥ ৮০</p><div class="speaker">ঘোর উবাচ।</div><p class="shloka-item">অচ্যুতস্য প্রসাদেন ময়া রাজ্যং মহামতে।<br>
+প্রাপ্তং ঘোরেণ তপসা নির্জিত্য দেহজান্ রিপূন্ ॥ ৮১</p><p class="shloka-item">অহমদ্যাপি তং দেবং সর্ব্বদেবনমস্কৃতম্।<br>
+পূজয়ামি মহাবাহো সর্ব্বশত্রুনিবর্হণম্ ॥ ৮২</p><p class="shloka-item">স মে দদাতি সৌখ্যানি রাজ্যং পুত্রাংস্ত্বয়া সমান্।<br>
+পত্নীঞ্চ চন্দ্রলেখাং বৈ স পালয়তি মে বিভুঃ ॥ ৮৩</p><p class="shloka-item">নহি পৃচ্ছাম্যহঞ্চান্যং কুশদ্বীপস্য চোত্তমম্।<br>
+এতদ্রাজ্যঞ্চ স্বর্গঞ্চ যত্র পূজামি কেশবম্ ॥ ৮৪</p><p class="shloka-item">এবং সম্বোধয়েৎ পুত্রং রাজ্যকামং সুরাধিপ ॥ ৮৫</p><p class="shloka-item">অথামাত্যো গতস্তস্য সুষেণো নাম দানবঃ।<br>
+সুতস্য চিত্তসম্ভাবং কথয়াম্যসুরাধিপ।<br>
+স তং প্রাহ যথা মন্ত্রী সর্ব্বশাস্ত্রার্থপারগঃ ॥ ৮৬</p><div class="speaker">সুষেণ উবাচ।</div><p class="shloka-item">স্বচক্রেণৈব নির্জিত্য সন্তুষ্টঃ পৃথিবীপতিঃ।<br>
+সমৃদ্ধধনরাষ্ট্রস্তু ক্ষিপ্রং নাশমুপৈতি হি ॥ ৮৭</p><p class="shloka-item">তস্মান্নৃপেণ যোগ্যেন সম্পত্তের্নয়বেদিনা।<br>
+পররাষ্ট্রসমাকাঙ্ক্ষা কর্ত্তব্যা শ্রিয়মিচ্ছতা ॥ ৮৮</p><p class="shloka-item">বল্কলাদানমিচ্ছন্তি মুনয়ো বনমাশ্রিতাঃ।<br>
+ন হি সামগ্র্যমুক্তান্তু নৃপা যে বসুধাধিপাঃ ॥ ৮৯</p><p class="shloka-item">পালয়ন্তি বিনা দণ্ডৈর্মহীং শম্ভুবলাদপি ॥ ৯০</p></div></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>যথাকালে তাহার গর্ভাধানাদি সংস্কার হইয়াছিল। তারপর বজ্রদণ্ড যোগ্যতা প্রাপ্ত হইয়া একদিন পিতাকে জিজ্ঞাসা করিল,—পিতঃ! আমি একটা কথা নিবেদন করিতেছি, আমার কথায় আমার অপরাধ গ্রহণ করিবেন না; যদি ভাল বলিয়া বোধ হয় ত গ্রহণ করিবেন। হে দৈত্যপ্রবর! দণ্ডবলসম্পন্ন রাজগণের অন্যরাজ্যজয়ে অভিলাষী হওয়া উচিত; আপনার ন্যায় থাকা উচিত নহে। কার্য্যজ্ঞ পুত্রের এই কথা শুনিয়া ঘোর উচ্চহাস্য করিয়া তাহাকে বলিল,—হে মহামতে! আমি শারীরিক রিপুসমুদায় পরাজয় করিয়া নারায়ণের প্রসাদে এই রাজ্য প্রাপ্ত হইয়াছি। হে মহাবাহো! আমি অদ্যাপি সেই সর্ব্বদেবনমস্কৃত সর্ব্বশত্রুনিবর্হণ দেবদেবকে পূজা করিয়া থাকি। তিনি আমাকে রাজ্য দিয়াছেন, তোমার ন্যায় পুত্র সকল দিয়াছেন, পত্নী চন্দ্রলেখাও তাঁহার প্রদত্ত। সেই প্রভুই আমার পালক, আমি অন্য রাজ্য জানিতেও চাহি না। বিষ্ণুপূজা-প্রভাবে আমার এই কুশদ্বীপস্থ উত্তম রাজ্য স্বর্গেরই তুল্য।</p><p>হে সুররাজ! ঘোর এইরূপে রাজ্যকামী পুত্রকে বারণ করিতে লাগিল। এই অবসরে মন্ত্রী সুষেণ নামে দানব রাজসকাশে উপস্থিত হইল। সর্ব্ববিদ্যাবিশারদ মন্ত্রী তাঁহাকে বলিল,—হে অসুররাজ! রাজপুত্রের মনোভাব অতি মহান্, আমি তাহা নিবেদন করিতেছি। নিষ্কণ্টক স্বরাজ্যমাত্রে সন্তুষ্ট রাজা ধনরাজ্যে সমৃদ্ধ হইলেও শীঘ্র বিনাশ প্রাপ্ত হন। ৭৭–৮৭। অতএব রাজনীতিবেত্তা, সম্পত্তি-অভিলাষী যোগ্য রাজা পররাজ্য-বিজয়ে অভিলাষী হইবেন। রাজন্! বনবাসী মুনিরাও অন্য বল্কল আহরণে ইচ্ছুক থাকেন (ক), আর রাজারা—যাঁহাদের যে সামগ্রী নাই, সেই রাজারা সে সামগ্রীতে অভিলাষী হইবেন না? বিনা যুদ্ধে রাজার রাজ্যপালন</p></div></div>
+<div class="footnotes"><strong>টীকা:</strong> (ক) বনবাসী মুনিরাই বল্কল থাকিলে বল্কল গ্রহণ করিতে ইচ্ছা করেন, কিন্তু রাজাদের সে নিয়ম নহে—ইহা এক প্রকার অর্থ।</div>
+</div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ১৩ — শ্লোক ৯১–১০৫</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><p class="shloka-item">কিন্তু সত্যব্রতো দেবঃ কেশবারাধনে রতঃ।<br>
+তস্য প্রসাদসম্পন্নো লব্ধাদেশো রিপূন্ জহি ॥ ৯১</p><p class="shloka-item">মন্ত্রিবাক্যানলোখেন উদ্যোতিতবপুং প্রতি।<br>
+মতির্দানবনাথস্য ব্রতারাধনমাযযৌ ॥ ৯২</p><p class="shloka-item">পুষ্যকে দ্বাদশী পুণ্যা সর্ব্বপাপনিবর্হণা।<br>
+কৃতা বা তেন সা শক্র ঘৃতপাত্রপ্রদায়িনা ॥ ৯৩</p><p class="shloka-item">তদা প্রত্যক্ষতস্তস্য দেবদেবো জনার্দ্দনঃ।<br>
+দদর্শ স্বাং তনুং শুভ্রাং পীতবাসাশ্চতুর্ভুজঃ ॥ ৯৪</p><p class="shloka-item">তং দৃষ্ট্বা স মহাঘোরঃ স্তবেন স্তবতে হরিম্ ॥ ৯৫</p><div class="speaker">ঘোর উবাচ।</div><p class="shloka-item">নমস্তে পীতবাসায় শঙ্খচক্রধরায় চ।<br>
+গদাশার্ঙ্গাসিধারিণে সর্ব্বদেবস্তুতায় চ ॥ ৯৬</p><p class="shloka-item">বামনায় অঘোরায় ত্রিবিক্রমধরায় চ।<br>
+মধুসূদন দৈত্যারে স্কন্দায় শ্রীধরায় চ ॥ ৯৭</p><p class="shloka-item">তব তেজঃপ্রসাদেন সর্ব্বান্ শত্রূন্ যথা বিভো।<br>
+বিজয়ামি যথা স্বর্গে তথা কুরু সুরেশ্বর ॥ ৯৮</p><p class="shloka-item">তস্য কারুণ্যতো বিষ্ণুস্তমেবং প্রতিপাদিতম্।<br>
+দুষ্টানাং দণ্ডনং ধর্ম্মঃ পূজিতস্য চ পূজনম্ ॥ ৯৯</p><p class="shloka-item">ন্যায়েন কোষসংবৃদ্ধির্মিত্ররক্ষা অরের্বধঃ।<br>
+এবং তস্য বরং দত্ত্বা ভূয়োঽপি গতবান্ হরিঃ ॥ ১০০</p><p class="shloka-item">সোঽপি লব্ধবরোদ্দামো মহাদর্পো বলান্বিতঃ।<br>
+সর্ব্বমন্ত্রিসমাজন্তু জ্ঞাত্বা পত্নীমপৃচ্ছত ॥ ১০১</p><p class="shloka-item">পূর্ব্বেণৈব বলক্ষেপং দত্ত্বা শত্রুং বশং নয়েৎ।<br>
+অতিবলং নাম রাজানং সাধয়ামাস দারুণঃ ॥ ১০২</p><p class="shloka-item">সৌবলঞ্চোগ্রনামানমাগ্নেয়াং দক্ষিণাং দিশম্।<br>
+নৈর্ঋতীং পশ্চিমাং কালবারুণ্যাখ্যং মহাবলম্ ॥ ১০৩</p><p class="shloka-item">সাধয়ামাস বালস্তু বায়ব্যাং দিশি সংস্থিতান্।<br>
+অনুহ্রাদমহাহ্রাদৌ চোত্তরামীশদিগ্‌গতাম্ ॥ ১০৪</p><p class="shloka-item">নির্জিত্য সর্ব্বনৃপতীংস্তথা দ্বীপেষু চোদ্যমম্ (ক) ॥ ১০৫</p></div></div>
+<div class="colophon"><strong>ইতি শ্রীদেবীপুরাণে ব্রহ্মেন্দ্রোপদেশো নাম দ্বিতীয়োঽধ্যায়ঃ ॥ ২ ॥</strong></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>আর ঐশ্বরিক নিয়মে রাজ্যরক্ষা হওয়া, একই কথা। কিন্তু মহারাজ ব্রত অবলম্বন করিয়াই আছেন। বিষ্ণু-আরাধনা করিয়া আপনি তাঁহার প্রসাদপাত্র; বিষ্ণুর আদেশ প্রাপ্ত হইয়া শত্রুজয় আপনার করা উচিত। দানবরাজ মন্ত্রীর বাক্যানলে সন্দীপ্ত হইয়া বিষ্ণুব্রত আচরণে কৃতনিশ্চয় হইলেন। হে ইন্দ্র! ঘোর বিষ্ণুকে ঘৃতপাত্র প্রদান করত পৌষীশুক্লাদ্বাদশীব্রত পালন করিলেন। তখন অসুররাজ শুক্লবর্ণ, পীতাম্বর-পরিধান, চতুর্ভুজমূর্ত্তিধারী দেবদেব জনার্দ্দনকে প্রত্যক্ষতঃ অবলোকন করিবামাত্র তাঁহাকে স্তব করিতে লাগিলেন,—আপনি পীতাম্বর, শঙ্খচক্রধারী, গদাশার্ঙ্গাসিসম্পন্ন এবং সর্ব্বদেবস্তুত; আপনাকে নমস্কার। হে বামন, অঘোর, ত্রিবিক্রম, শ্রীধর! আপনাকে নমস্কার; হে মধুসূদন! তুমিই দৈত্যারি, তুমিই কার্ত্তিকেয়। হে প্রভো! আপনার তেজঃপ্রভাবে স্বর্গে সকল শত্রু যাহাতে জয় করিতে পারি, হে সুরেশ্বর! তাহা আপনাকে করিতে হইবে।</p><p>বিষ্ণু ঘোরের কার্য্য অবগত হইয়াও তাহার প্রতি দয়া করিয়া, দুষ্টের দণ্ড, ধার্ম্মিকের পূজা, ন্যায়পথে ধনবৃদ্ধি, মিত্র-রক্ষা এবং শত্রুবধ—এই সব বর তাহাকে পুনরায় দিয়া অন্তর্হিত হইলেন। মহাবলসম্পন্ন ঘোর পুনরায় বরলাভ করিয়া মহাদর্পে সমগ্র মন্ত্রিবৃন্দকে এবং পত্নীকে কর্ত্তব্য জিজ্ঞাসা করিলেন। হে শক্র! তাঁহাদিগের পরামর্শমত দুর্দ্ধর্ষ ঘোর পূর্ব্বদিকে যাত্রা করিয়া অতিবল নামক রাজাকে জয় করিয়া পূর্ব্বদিক্ অধিকার করিলেন। সৌবল রাজা এবং উগ্র রাজাকে জয় করিয়া অগ্নিকোণ এবং দক্ষিণদিক্ অধিকার করিলেন। কালবারুণ নামক মহাবল রাজাকে জয় করিয়া নৈর্ঋত কোণ এবং পশ্চিমদিক্ আয়ত্ত করিলেন। ঘোরের বালক পুত্র বায়ুকোণস্থিত রাজগণকে, অনুহ্রাদ-মহাহ্রাদ প্রভৃতিকে আর উত্তরদিক্ ও ঈশান কোণ জয় করিল। এইরূপে সর্ব্বদ্বীপস্থিত রাজগণকে জয় করিয়াও ঘোর দৈত্যের অন্যস্থানজয়ে উদ্যম রহিল। ৮৮–১০৫।</p></div></div>
+<div class="footnotes"><strong>পাঠান্তর:</strong> (ক) চোত্তমম্ ইতি চ পাঠঃ।</div>
+<div class="colophon"><strong>দ্বিতীয় অধ্যায় সমাপ্ত ॥ ২ ॥</strong></div>
+</div><nav class="ch-nav"><a href="adhyay-01.html">← প্রথমোঽধ্যায়ঃ।</a><a href="./">সূচীপত্র</a><a href="adhyay-03.html">তৃতীয়োঽধ্যায়ঃ। →</a></nav></section>
+</main>
+<script>
+let fs=15;try{fs=parseInt(localStorage.getItem('gp_fs'))||15}catch(e){}
+function apply(){document.documentElement.style.setProperty('--base-size',fs+'px')}
+function changeFontSize(d){fs=Math.max(12,Math.min(22,fs+d));apply();try{localStorage.setItem('gp_fs',fs)}catch(e){}}
+function setLayout(m){document.body.classList.remove('two-col','one-col');document.body.classList.add(m);
+document.getElementById('btnTwoCol').classList.toggle('btn-active',m==='two-col');document.getElementById('btnOneCol').classList.toggle('btn-active',m==='one-col');
+try{localStorage.setItem('gp_layout',m)}catch(e){}}
+apply();try{const l=localStorage.getItem('gp_layout');if(l)setLayout(l)}catch(e){}
+</script>
+</body></html>
