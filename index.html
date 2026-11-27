@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>গল্পঘর পাঠাগার — অনলাইনে বই পড়ুন</title>
+  <meta name="description" content="গল্পঘর পাঠাগার — পুরনো দুর্লভ বাংলা বইয়ের শুদ্ধ ইউনিকোড সংস্করণ অনলাইনে পড়ুন।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#1a1614; --muted:#574e47; --paper:#fffdf9; --border:#d6cbb9; --accent:#8b1e24; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:#e7e2d8; color:var(--ink); font-family:'Hind Siliguri', sans-serif; line-height:1.7; }
+    header { background:#1f1b18; color:#fff; padding:14px 20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; }
+    header .brand { font-family:'Noto Serif Bengali', serif; font-size:20px; font-weight:800; color:#fcd34d; text-decoration:none; }
+    header nav a { color:#e7e5e4; text-decoration:none; font-weight:600; font-size:14px; margin-left:16px; }
+    header nav a:hover { color:#fcd34d; }
+    .hero { text-align:center; padding:48px 20px 28px; }
+    .hero .orn { color:var(--accent); letter-spacing:6px; font-size:18px; }
+    .hero h1 { font-family:'Noto Serif Bengali', serif; font-size:40px; font-weight:800; color:var(--accent); margin:8px 0 6px; }
+    .hero p { color:var(--muted); max-width:620px; margin:0 auto; font-size:16px; }
+    .shelf { max-width:1040px; margin:0 auto 60px; padding:0 16px; display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:22px; }
+    .book { background:var(--paper); border:1px solid var(--border); border-radius:10px; overflow:hidden; box-shadow:0 8px 24px rgba(0,0,0,.10); display:flex; flex-direction:column; transition:transform .18s ease, box-shadow .18s ease; }
+    .book:hover { transform:translateY(-3px); box-shadow:0 12px 30px rgba(0,0,0,.16); }
+    .cover { aspect-ratio:3/4; background:radial-gradient(circle at center, #fffef9 55%, #f3e6cf 100%); border-bottom:1px solid var(--border); display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:18px; position:relative; }
+    .cover::before { content:""; position:absolute; inset:10px; border:3px double var(--accent); border-radius:4px; }
+    .cover .t { font-family:'Noto Serif Bengali', serif; font-size:30px; font-weight:800; color:var(--accent); }
+    .cover .a { font-family:'Noto Serif Bengali', serif; font-size:14px; font-weight:600; margin-top:6px; }
+    .cover .e { font-size:13px; color:var(--muted); margin-top:14px; border-top:1px solid var(--accent); border-bottom:1px solid var(--accent); padding:2px 12px; }
+    .info { padding:14px 16px 16px; display:flex; flex-direction:column; gap:6px; flex:1; }
+    .info h2 { font-family:'Noto Serif Bengali', serif; font-size:19px; margin:0; }
+    .info .meta { font-size:13px; color:var(--muted); }
+    .tag { display:inline-block; font-size:12px; font-weight:700; color:var(--accent); background:#fdf2f2; border:1px solid #f3c6c6; padding:1px 10px; border-radius:999px; width:fit-content; }
+    .read { margin-top:auto; display:block; text-align:center; background:#b91c1c; color:#fff; text-decoration:none; font-weight:700; padding:9px; border-radius:7px; }
+    .read:hover { background:#991b1b; }
+    .soon .cover { filter:grayscale(.6); opacity:.75; }
+    .soon .read { background:#a8a29e; pointer-events:none; }
+    footer { text-align:center; color:var(--muted); font-size:13px; padding:20px; border-top:1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">📚 গল্পঘর</a>
+    <nav>
+      <a href="/">হোম</a>
+      <a href="/pathagar/">পাঠাগার</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="orn">❖ ❖ ❖</div>
+    <h1>গল্পঘর পাঠাগার</h1>
+    <p>পুরনো, দুর্লভ বাংলা বই — পরিষ্কার ইউনিকোড টেক্সটে, মূল শ্লোক ও বঙ্গানুবাদ সহ। অনলাইনে পড়ুন, ফন্ট ছোট-বড় করুন, কপি করুন বা PDF হিসেবে সেভ করুন।</p>
+  </section>
+
+  <main class="shelf">
+    <article class="book">
+      <div class="cover">
+        <div class="t">দেবীপুরাণম্</div>
+        <div class="a">মহর্ষি বেদব্যাস-বিরচিতম্</div>
+        <div class="e">মূল ও বঙ্গানুবাদ</div>
+      </div>
+      <div class="info">
+        <h2>দেবীপুরাণম্</h2>
+        <div class="meta">সম্পাদনা: শ্রীযুক্ত পঞ্চানন তর্করত্ন • দ্বিতীয় সংস্করণ, সন ১৩৩৪</div>
+        <span class="tag">ভূমিকা, সূচীপত্র ও ১ম অধ্যায়</span>
+        <a class="read" href="/pathagar/devi-puranam/">📖 পড়ুন</a>
+      </div>
+    </article>
+
+    <article class="book soon">
+      <div class="cover">
+        <div class="t">শীঘ্রই আসছে</div>
+        <div class="e">নতুন বই</div>
+      </div>
+      <div class="info">
+        <h2>আরও বই</h2>
+        <div class="meta">নতুন বই খুব শীঘ্রই এই পাঠাগারে যোগ হবে।</div>
+        <a class="read" href="#">শীঘ্রই</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>© গল্পঘর • golpoghor.store</footer>
+</body>
+</html>
