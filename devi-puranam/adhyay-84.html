@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>চতুরশীতিতমোঽধ্যায়ঃ। — দেবীপুরাণম্ | গল্পঘর পাঠাগার</title>
+<meta name="description" content="দেবীপুরাণম্ — মূল সংস্কৃত শ্লোক ও শুদ্ধ বঙ্গানুবাদ, গল্পঘর পাঠাগারে অনলাইনে পড়ুন।">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Noto+Serif+Bengali:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+    :root {
+      --ink: #1a1614;
+      --muted: #574e47;
+      --paper: #fffdf9;
+      --border: #d6cbb9;
+      --accent: #8b1e24;
+      --accent-soft: #fdf2f2;
+      --base-size: 15px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #e7e2d8;
+      color: var(--ink);
+      font-family: 'Noto Serif Bengali', Georgia, serif;
+      font-size: var(--base-size);
+      line-height: 1.78;
+    }
+
+    /* Top Control Toolbar (Hidden in Print / PDF) */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #1f1b18;
+      color: #fff;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+      font-family: 'Hind Siliguri', sans-serif;
+    }
+
+    .toolbar-brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .toolbar-brand strong {
+      font-size: 16px;
+      color: #fcd34d;
+    }
+
+    .toolbar-brand span {
+      font-size: 12px;
+      color: #d6d3d1;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: 'Hind Siliguri', sans-serif;
+      border: 1px solid #44403c;
+      background: #292524;
+      color: #fafaf9;
+      padding: 7px 13px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    a.btn { text-decoration: none; display: inline-block; }
+    .btn:hover {
+      background: #44403c;
+    }
+
+    .btn-primary {
+      background: #b91c1c;
+      border-color: #dc2626;
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #991b1b;
+    }
+
+    .btn-active {
+      background: #d97706;
+      border-color: #f59e0b;
+      color: #1c1917;
+    }
+
+    /* Main Book Sheet Container */
+    .book-container {
+      max-width: 210mm;
+      margin: 24px auto 48px;
+      padding: 0 12px;
+    }
+
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+      padding: 20mm 18mm;
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    /* Decorative Classic Bengali Book Title Page */
+    .title-page {
+      min-height: 255mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+      border: 4px double var(--accent);
+      padding: 24mm 16mm;
+      background: radial-gradient(circle at center, #fffef9 60%, #faf3e5 100%);
+    }
+
+    .title-ornament {
+      color: var(--accent);
+      font-size: 20px;
+      letter-spacing: 6px;
+      margin-bottom: 8px;
+    }
+
+    .main-title {
+      font-size: 46px;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 10px 0 8px;
+      line-height: 1.25;
+    }
+
+    .sub-author {
+      font-size: 22px;
+      font-weight: 600;
+      color: #292524;
+      margin: 6px 0;
+    }
+
+    .edition-pill {
+      display: inline-block;
+      margin: 14px auto;
+      padding: 5px 22px;
+      border-top: 1.5px solid var(--accent);
+      border-bottom: 1.5px solid var(--accent);
+      font-size: 17px;
+      font-weight: 600;
+      color: #44403c;
+    }
+
+    .editor-block {
+      margin: 26px 0;
+      font-size: 18px;
+      line-height: 1.9;
+    }
+
+    .editor-name {
+      font-size: 24px;
+      font-weight: 700;
+      color: #1c1917;
+    }
+
+    .publisher-block {
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+      font-size: 15px;
+      color: #44403c;
+      line-height: 1.85;
+    }
+
+    /* Section Headings */
+    .section-heading {
+      text-align: center;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 0 0 18px;
+      padding-bottom: 8px;
+      border-bottom: 2px double var(--border);
+    }
+
+    .chapter-banner {
+      text-align: center;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    .chapter-banner .book-name {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 0;
+    }
+
+    .chapter-banner .chapter-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: #292524;
+      margin: 4px 0 0;
+    }
+
+    .running-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      border-bottom: 1px solid #e7e0d4;
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+      font-family: 'Hind Siliguri', sans-serif;
+    }
+
+    .prose p {
+      text-align: justify;
+      text-indent: 24px;
+      margin: 0 0 12px;
+    }
+
+    .signature {
+      text-align: right;
+      font-weight: 700;
+      margin-top: 20px;
+      font-size: 16px;
+    }
+
+    /* Table of Contents */
+    .toc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .toc-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      line-height: 1.48;
+    }
+
+    .toc-table th {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--border);
+      padding: 5px 6px;
+      text-align: left;
+      font-family: 'Hind Siliguri', sans-serif;
+    }
+
+    .toc-table td {
+      border: 1px solid #e5ddd0;
+      padding: 3.5px 6px;
+      vertical-align: top;
+    }
+
+    .toc-table td.ch-col {
+      white-space: nowrap;
+      font-weight: 700;
+      color: #3f3630;
+      width: 58px;
+    }
+
+    .toc-table td.pg-col {
+      text-align: right;
+      white-space: nowrap;
+      font-weight: 600;
+      color: var(--accent);
+      width: 38px;
+    }
+
+    /* Shloka & Translation Blocks */
+    .mangalacharan {
+      text-align: center;
+      background: #faf6ee;
+      border: 1px solid #e2d7c3;
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-weight: 600;
+      color: #3b1719;
+    }
+
+    .page-block {
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .page-block:last-child {
+      border-bottom: none;
+    }
+
+    .orig-page-badge {
+      display: inline-block;
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #f3c6c6;
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .shloka-section {
+      background: #fbf8f1;
+      border-left: 3px solid var(--accent);
+      padding: 12px 16px;
+      margin-bottom: 12px;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .shloka-label, .anubad-label {
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .anubad-label {
+      color: #1e3a5f;
+    }
+
+    .ch-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-family:"Hind Siliguri",sans-serif;font-size:14px;font-weight:600;margin:0 0 18px;padding:8px 0;border-bottom:1px solid var(--border)}
+.ch-nav+.chapter-banner{margin-top:6px}
+.sheet>.ch-nav:last-child{border-bottom:0;border-top:1px solid var(--border);margin:18px 0 0}
+.ch-nav a{color:var(--accent);text-decoration:none}.ch-nav a:hover{text-decoration:underline}.ch-nav .soon{color:var(--muted);font-weight:500}
+a.btn{text-decoration:none;display:inline-block}
+.toc-table a{color:var(--accent);text-decoration:none}.toc-table tr.na td{color:#a8a29e}.toc-note{text-align:center;color:var(--muted);font-family:"Hind Siliguri",sans-serif;font-size:14px}
+.read-btn{display:inline-block;background:#b91c1c;color:#fff;text-decoration:none;font-weight:700;padding:10px 22px;border-radius:8px;font-family:"Hind Siliguri",sans-serif}
+hr.dbl{border:0;border-top:2px double var(--border);margin:34px 0 28px}
+p.plain{text-align:justify}
+.two-col .shloka-body {
+      column-count: 2;
+      column-gap: 24px;
+      column-rule: 1px solid #e5dccb;
+    }
+
+    .two-col .anubad-body {
+      column-count: 2;
+      column-gap: 24px;
+      column-rule: 1px solid #e5dccb;
+    }
+
+    .shloka-item {
+      margin: 0 0 8px;
+      break-inside: avoid;
+      font-size: 0.96em;
+    }
+
+    .speaker {
+      font-weight: 700;
+      color: var(--accent);
+      margin: 10px 0 6px;
+      text-align: center;
+      break-after: avoid;
+    }
+
+    .anubad-section {
+      padding: 6px 4px;
+    }
+
+    .anubad-body p {
+      text-align: justify;
+      margin: 0 0 10px;
+    }
+
+    .footnotes {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px solid #e2d9cb;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .colophon {
+      text-align: center;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 18px 0 6px;
+      font-size: 16px;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1c1917;
+      color: #fef3c7;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-family: 'Hind Siliguri', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+      z-index: 200;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .toast.show {
+      opacity: 1;
+    }
+
+    @media (max-width: 720px) {
+      .sheet {
+        padding: 20px 14px;
+      }
+      .title-page {
+        min-height: auto;
+        padding: 32px 16px;
+      }
+      .toc-grid {
+        grid-template-columns: 1fr;
+      }
+      .two-col .shloka-body,
+      .two-col .anubad-body {
+        column-count: 1;
+      }
+    }
+
+    /* Print / Save as Clear Text PDF Styles */
+    @page {
+      size: A4 portrait;
+      margin: 14mm 14mm 16mm 14mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+      }
+      .toolbar, .toast {
+        display: none !important;
+      }
+      .book-container {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+      }
+      .sheet {
+        box-shadow: none !important;
+        border: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        page-break-after: always;
+        break-after: page;
+      }
+      .sheet:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+      .title-page {
+        min-height: 255mm;
+        padding: 22mm 14mm !important;
+      }
+      .shloka-section {
+        background: #faf8f4 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  
+@media print{.ch-nav{display:none!important}}
+.mantra-block{background:#fbf8f1;border:1px solid #e2d7c3;border-radius:6px;padding:12px 16px;margin:0 0 12px}.mantra-block p{margin:0 0 6px}
+</style>
+</head>
+<body class="two-col">
+<div class="toolbar">
+  <div class="toolbar-brand"><strong>📖 দেবীপুরাণম্ — চতুরশীতিতমোঽধ্যায়ঃ।</strong><span>দেবীপুরাণম্ • মূল শ্লোক ও বঙ্গানুবাদ</span></div>
+  <div class="toolbar-actions">
+    <a class="btn" href="/pathagar/">← পাঠাগার</a>
+    <a class="btn" href="./">📑 সূচীপত্র</a>
+    <button class="btn btn-active" id="btnTwoCol" onclick="setLayout('two-col')">২-কলাম</button>
+    <button class="btn" id="btnOneCol" onclick="setLayout('one-col')">১-কলাম</button>
+    <button class="btn" onclick="changeFontSize(-1)">A−</button>
+    <button class="btn" onclick="changeFontSize(1)">A+</button>
+    <button class="btn btn-primary" onclick="window.print()">📄 PDF</button>
+  </div>
+</div>
+<main class="book-container" id="bookRoot">
+<section class="sheet"><nav class="ch-nav"><a href="adhyay-83.html">← ত্র্যশীতিতমোঽধ্যায়ঃ।</a><a href="./">সূচীপত্র</a><span class="soon">পরের অধ্যায় শীঘ্রই আসছে</span></nav><div class="chapter-banner"><h2 class="book-name">দেবীপুরাণম্।</h2><div class="chapter-name">চতুরশীতিতমোঽধ্যায়ঃ।</div></div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ২৯৫–২৯৭ — ইন্দ্রের প্রশ্ন, শিবের শক্তিদান, রুরুর সহিত শিবের যুদ্ধ ও রক্তজাত ভূতগণ (শ্লোক ১–২০)</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><div class="speaker">শক্র উবাচ।</div><p class="shloka-item">ভগবন্ ভবতীখ্যাতিমরাতিক্ষয়জাং কথাম্।<br>
+সুমনাকৃষ্টিজননীং শ্রোতুমিচ্ছামি তত্ত্বতঃ ॥ ১</p><p class="shloka-item">কথং স দৈত্যরাজেন্দ্রো মহাবলপরাক্রমঃ।<br>
+অজয়ঃ সর্ব্বদেবানাং ভবান্যা বধিতো বদ ॥ ২</p><div class="speaker">শ্রীভগবানুবাচ।</div><p class="shloka-item">শৃণু তে কথয়িষ্যামি দেব্যাঃ কীর্ত্তিং রুরোর্বধম্।<br>
+যথা পৃষ্টস্ত্বয়া শক্র তথাহং তে নিবোধত ॥ ৩</p><p class="shloka-item">দত্ত্বা শক্তিং স্বকায়েভ্যো দেবদেবেন বাসব।<br>
+গচ্ছধ্বং সগণাঃ সর্ব্বে বিষ্ণুব্রহ্মপুরন্দরাঃ ॥ ৪</p><p class="shloka-item">তদাদেশাদ্ বয়ং সর্ব্বে গতা যত্রাসুরাধিপঃ।<br>
+তথা তেন জিতাস্তস্মাৎ পুনস্তত্রৈব আগতাঃ।<br>
+স চ ক্রোধসমাবিষ্টঃ শম্ভুং ঘাতায় আগতঃ ॥ ৫</p><p class="shloka-item">তং দৃষ্ট্বা সহসা শম্ভুর্গণান্ সর্ব্বান্ সমাদিশৎ।<br>
+যোধধ্বং দানবেন্দ্রেণ দেবানাং হিতকাম্যয়া ॥ ৬</p><p class="shloka-item">তথা স গণসঙ্ঘেন বেষ্ট্যমানোঽপি বাসব।<br>
+নির্জ্জিত্য সহসা দেবান্ শিবোপরি ব্যবস্থিতঃ ॥ ৭</p><p class="shloka-item">এতস্মিন্নন্তরে দেব রূপং কৃত্বা তু ভৈরবম্।<br>
+কিল বিধ্বংসয়িষ্যেতি ন চ ভীতঃ প্রহর্ষিতঃ ॥ ৮</p><p class="shloka-item">ততস্তস্যাহবং ঘোরং সহ দেবেন শম্ভুনা।<br>
+সঞ্জাতং সহদেবানাং দানবানাং ভয়ঙ্করম্ ॥ ৯</p><p class="shloka-item">কথঞ্চিৎ সুপ্রযত্নেন বীর্য্যবন্তশ্চ বাসব।<br>
+ছিন্নং তস্য তদা কণ্ঠং ধারাসৃগ্ভূতলং গতম্ ॥ ১০</p><p class="shloka-item">অসংখ্যা রুধিরাত্তত্র নির্গতাঃ কাশ্যপীতলাৎ।<br>
+ভূতাস্তু ভূতিরক্তাঙ্গাঃ কবচিনঃ সোত্তরচ্ছদাঃ।<br>
+সুরক্তনাগপট্টৈশ্চ আপীড়িতোঽপি তাড়িতাঃ।<br>
+বিকাশোদ্যতনিস্ত্রিংশতড়িদ্ধস্তাঃ সখেটকাঃ ॥ ১১</p><p class="shloka-item">আয়ামিতশিরোৎকম্পবিষাণকরকার্ম্মুকাঃ।<br>
+প্রভাম্পাতালমাকাররথাঙ্গিকরভীষণাঃ ॥ ১২</p><p class="shloka-item">প্রপীড়িতাগ্রসংবর্দ্ধক্ষুভিতাম্বররাগিণঃ।<br>
+প্রদেশিনীসনাসাক্ষিবর্ত্তিতোষ্ঠধ্বজা মতাঃ ॥ ১৩</p><p class="shloka-item">বৈজয়ন্তীধরা রৌদ্রাঃ পরিঘশক্তিপাণয়ঃ।<br>
+জ্বলন্তাগ্নিলতাকারপট্টিশোদ্যতশক্তিভৃৎ ॥ ১৪</p><p class="shloka-item">কণ্টকটকরাঃ কেচিৎ পাশাঙ্কুশকরাস্তথা।<br>
+ভল্লীকর্ণীকচন্দ্রার্দ্ধকুঠারকরভাস্বরাঃ ॥ ১৫</p><p class="shloka-item">মুঞ্চন্ত্যস্ত্রমহৌঘানি বলন্তো বলদর্পিতাঃ।<br>
+ভয়ব্রীড়োজ্ঝিতমনাঃ শৌর্য্যবীর্য্যবলান্বিতাঃ ॥ ১৬</p><p class="shloka-item">কেচিৎ স্যন্দনমারূঢ়া মৃগরাজস্থিতাঃ পরে।<br>
+গজবাজিস্থঋক্ষস্থাঃ পদস্থামোঘবীর্য্যয়ঃ ॥ ১৭</p><p class="shloka-item">লক্ষকোটিবিভাগৈশ্চ বেষ্টিতস্তৈর্মহাবলৈঃ।<br>
+ছিদ্যন্তে ভেদমায়ান্তি নির্বর্ত্তন্তে শিবায়ুধৈঃ ॥ ১৮</p><p class="shloka-item">বিশীর্য্যন্তোঽপি বাণৌঘৈঃ সম্মুখং প্রবহন্তি চ।<br>
+রক্তমেদেন গৌঃ পূর্ণা তেষাং কায়োদ্ভবেন চ ॥ ১৯</p><p class="shloka-item">ততো ব্রহ্মাদয়ো দেবা ভয়ং জগ্মুঃ সবাসবাঃ।<br>
+যদি স্যান্নির্জ্জিতো দেবঃ ক্ষয়ঃ সর্ব্বদিবৌকসাম্ ॥ ২০</p></div></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>ইন্দ্র বলিলেন,—ভগবন্! দেবী কিরূপে অরাতিকুলের বধ সাধন করিয়া দেবগণের আনন্দ উৎপাদন করিয়াছিলেন এবং কিরূপেই বা দেবগণের অজেয় মহাবল-পরাক্রম দৈত্যপতিকে বিনষ্ট করিয়াছিলেন, এক্ষণে তাহাই বর্ণনা করুন। ভগবান্ কহিলেন,—হে শক্র! তোমার জিজ্ঞাসানুসারে রুরুবধ-সম্বন্ধিনী দেবীর কীর্ত্তি শ্রবণ কর, আমি সমস্তই বলিতেছি। দেবদেব মহেশ্বর আমাদের সেইরূপ স্তবে সন্তুষ্ট হইয়া আপনার শরীর হইতে শক্তি প্রদান করিয়া আমাদিগকে বলিলেন,—হে ব্রহ্মাদি দেবগণ। তোমরা যথাস্থানে গমন কর। আমরা তাঁহার আদেশ মত পূর্ব্বে যেস্থানে দুষ্ট দৈত্যপতি কর্ত্তৃক পরাজিত হইয়াছিলাম, সেইস্থানে উপস্থিত হইলাম। কিন্তু পুনর্ব্বার যুদ্ধে পরাজিত হইয়া, কি করিব, পুনর্ব্বার তথায় গমন করিলাম। তখন দুষ্ট দৈত্যপতি ক্রুদ্ধ হইয়া শম্ভুকে বধ করিবার অভিলাষে তথায় উপস্থিত হইল। তাহাকে দেখিয়া মহেশ্বর স্বীয় প্রমথগণকে আদেশ দিলেন যে, তোমরা দেবগণের হিতার্থ দৈত্যপতির সহিত যুদ্ধে প্রবৃত্ত হও। অনন্তর প্রমথগণ দেবগণের সহিত মিলিত হইয়া যুদ্ধ করিতে লাগিল, কিন্তু দৈত্যপতি ক্ষণমাত্রে তাহাদের সকলকেই পরাজিত করিয়া মহেশ্বরের প্রতি ধাবিত হইল। তখন মহাদেব ক্রুদ্ধ হইয়া স্বয়ং ভৈরবমূর্ত্তি ধারণ করিয়া “দুরাত্মন্! এখনি তোর বিনাশ সাধন করিতেছি” এই বলিয়া যুদ্ধে প্রবৃত্ত হইলেন। উভয়ের তুমুলসংগ্রাম আরব্ধ হইল। তাঁহাদের যুদ্ধ দেখিয়া দেবাসুর সকলেরই ভয় হইতে লাগিল। উভয়ের গাত্র হইতে রক্তধারা নির্গত হইয়া ক্ষিতিতল প্লাবিত করিতে লাগিল। মহাদেবের শরীর হইতে রক্তধারা ভূমিতলে পড়িবামাত্র অসংখ্য ভূতগণ উদ্ভূত হইয়া আকাশ আচ্ছন্ন করিল। তাহাদের অঙ্গে কবচ, উত্তরীয়, এবং পরিধান রক্তবস্ত্র। শিখাদেশে মাল্য এবং সকলেরই হস্তে নিস্ত্রিংশ বিদ্যুতের ন্যায় ঝক্‌ঝক্ করিতেছে। কাহারও হস্তে খেটক, কাহারও হস্তে শার্ঙ্গধনু এবং কাহারও হস্তে রথচক্র। সকলে মস্তক সঞ্চালন করিতে করিতে যুদ্ধক্ষেত্রে উপস্থিত হইল। তাহাদের দুঃসহ তেজে যেন সূর্য্যদেবও পীড়িত হইতে লাগিলেন। কাহার কাহারও নাসিকা ও চক্ষু অতিশয় দীর্ঘ, কাহারও বা দন্তপংক্তি ওষ্ঠ অতিক্রম করিয়া বহির্গত হইয়াছে। উহারা সকলে কেহ পতাকা, কেহ পরিঘ, এইরূপ জ্বলন্ত অগ্নির ন্যায় শক্তি, পট্টিশ, কণ্টক, পাশ, অঙ্কুশ, ভল্ল, কর্ণিকা, অর্দ্ধচন্দ্র, কুঠার ইত্যাদি বিবিধ অস্ত্রশস্ত্র ধারণ করিয়া বলদর্পে যুদ্ধক্ষেত্রে অস্ত্রত্যাগ করিতে আরম্ভ করিল। তাহারা সকলে নির্ভয় এবং শৌর্য্যবীর্য্যাদিসম্পন্ন। কেহ রথে, কেহ সিংহে, কেহ গজে, কেহ অশ্বে, কেহ ভল্লুকে আরোহণ করিয়া, কেহ কেহ বা পদচালনে যুদ্ধ করিতে লাগিল। এইরূপ লক্ষ কোটি মহাবল প্রমথগণ দৈত্যপতিকে বেষ্টন করিল। কিন্তু অসুরদিগের বাণপাতে তাহাদের অঙ্গ ভিন্নভিন্ন হইতে লাগিল। দৈত্যপতির নিশিত শরাঘাতে প্রমথগণের অঙ্গে রক্তস্রোত বহিতে লাগিল এবং সেই রক্তধারা ক্রমে পৃথিবী প্লাবিত করিতে লাগিল। ইহা দেখিয়া ব্রহ্মা ও ইন্দ্রাদি দেবগণ সকলেই ভীত হইয়া ভাবিতে লাগিলেন যে, যদি এই যুদ্ধে মহেশ্বরের পরাজয় হয়, তবে নিশ্চয়ই সমস্ত দেবগণের সর্ব্বনাশ হইবে। ১—২০।</p></div></div>
+<div class="footnotes"><strong>টীকা (অনুবাদক):</strong> মূলে ১০ ও ১১-এর মাঝে ছয় চরণ; প্রথম দুই চরণ ১০ এবং পরের চার চরণ ১১ ধরা হইল। ৫ তিন চরণের। ১১-এর দ্বিতীয় চরণ স্ক্যানে অস্পষ্ট (‘ভূতাধং ভূতিরুক্তকঃ’ মত দেখায়); অনুবাদের ‘রক্তবস্ত্র’ অনুসারে ‘ভূতাস্তু ভূতিরক্তাঙ্গাঃ’ পাঠ ধরা হইল। ১২–১৫-এর সমাসবহুল চরণগুলি মুদ্রিত রূপের যথাসম্ভব নিকটে রাখা হইল।</div>
+</div>
+<div class="page-block"><span class="orig-page-badge">মূল গ্রন্থ পৃষ্ঠা ২৯৭ — ব্রহ্মার চিন্তা, ব্রহ্মাণীর উৎপত্তি ও যুদ্ধ, শিবের বিস্ময় (শ্লোক ২১–২৬)</span>
+<div class="shloka-section"><span class="shloka-label">মূল শ্লোক</span><div class="shloka-body"><p class="shloka-item">এতস্মিন্নন্তরে শক্র ব্রহ্মা চিন্তয়তে ক্রিয়াঃ।<br>
+স্ত্রীরূপধারিণী ভূত্বা সহায়ত্বং মহেশ্বরে ॥ ২১</p><p class="shloka-item">ক্ষিপ্রং কুর্য্যাঃ স্বকার্য্যেদং এবং বিশ্বেশ্বরে রণে।<br>
+তত্রোৎপাদিতবান্ ব্রহ্মা স্বশক্তিং কিরণোজ্জ্বলাম্।<br>
+কমণ্ডলুকরাং দেবীং শরাসনকরাং তথা ॥ ২২</p><p class="shloka-item">একৈকাং কোটিরূপেণ সর্ব্বায়ুধধরাং স্থিতা।<br>
+নিরস্তি ন চ হন্যন্তে পাতয়ন্তি সহস্রশঃ(ক) ॥ ২৩</p><p class="shloka-item">ব্রহ্মরূপধরা কিন্তু ললনাকারবিগ্রহা।<br>
+হংসস্যন্দনমারূঢ়া স্বকীয়ায়ুধধারিণী ॥ ২৪</p><p class="shloka-item">তর্জ্জয়ন্তী মহৌজেন দানবানাং ভয়ঙ্করী।<br>
+তস্যা ঘোরাণি কর্ম্মাণি দৃষ্ট্বা স বিস্ময়ন্ শিবঃ ॥ ২৫</p><p class="shloka-item">কা পুনঃ স্রষ্টুঃ সুস্নেহা সদা তে প্রতিপক্ষজিৎ।<br>
+অন্যা শক্তির্দ্বিতীয়াহং সৃজামি অপরাজিতাম্ ॥ ২৬</p></div></div>
+<div class="colophon"><strong>ইতি শ্রীদেবীপুরাণে রুরুবধে ব্রহ্মাণ্যুৎপত্তির্নাম চতুরশীতিতমোঽধ্যায়ঃ ॥ ৮৪ ॥</strong></div>
+<div class="anubad-section"><span class="anubad-label">বঙ্গানুবাদ</span><div class="anubad-body"><p>এই সময়ে ব্রহ্মা চিন্তা করিতে করিতে উপায় স্থির করিলেন যে, আমি স্ত্রীরূপ ধারণ করিয়া যুদ্ধে মহেশ্বরের সাহায্য করিব। এই চিন্তা করিয়া তিনি তৎক্ষণাৎ স্বীয় শক্তি সৃষ্টি করিলেন। ইঁহার সমুজ্জ্বল বর্ণ, এক হস্তে কমণ্ডলু এবং অন্য হস্তে শরাসন। তিনি একাকিনী হইলেও কোটি কোটি মূর্ত্তি ধারণ করিয়া একেবারে বিবিধ অস্ত্র নিক্ষেপ করিতে লাগিলেন। তিনি ব্রহ্মার ন্যায় রূপ ধারণ করিলেও স্ত্রীমূর্ত্তি বলিয়া লক্ষিত হয়েন। তিনি হংসাসনে আরোহণ করিয়া স্বীয় আয়ুধ ধারণপূর্ব্বক দানবসৈন্যের প্রতি তর্জ্জন গর্জ্জন করিতে লাগিলেন। তাঁহাকে দেখিবামাত্র দানবগণের মনে ভয়সঞ্চার হইতে লাগিল। তাঁহার ঈদৃশ ঘোর কর্ম্ম অবলোকন করিয়া মহাদেব বিস্ময়াবিষ্ট হইলেন। পরে শত্রুবিনাশের হেতুভূত বিধাতার এই সৃষ্টি বিবেচনা করিয়া ইঁহার দ্বিতীয়া শক্তি অপরাজিতা স্বয়ং সৃষ্টি করিব বলিয়া মনে করিলেন। ২১—২৬।</p></div></div>
+<div class="footnotes"><strong>পাঠান্তর:</strong> (ক) ‘তত্রেত্যাদি শ্লোকদ্বয়ং কেষুচিন্নাস্তি।’ <strong>টীকা (অনুবাদক):</strong> ২২ তিন চরণের। ২৬-এর প্রথম চরণ স্ক্যানে কিছু অস্পষ্ট; মুদ্রিত রূপের নিকটবর্ত্তী পাঠ রাখা হইল। মূলে এই অধ্যায়ের পৃ. ২৯৭-এর শিরোনামে ভুলবশতঃ ‘পঞ্চাশীতিতমোঽধ্যায়ঃ’ ছাপা আছে।</div>
+<div class="colophon"><strong>চতুরশীতিতম অধ্যায় সমাপ্ত ॥ ৮৪ ॥</strong></div>
+</div><nav class="ch-nav"><a href="adhyay-83.html">← ত্র্যশীতিতমোঽধ্যায়ঃ।</a><a href="./">সূচীপত্র</a><span class="soon">পরের অধ্যায় শীঘ্রই আসছে</span></nav></section>
+</main>
+<script>
+let fs=15;try{fs=parseInt(localStorage.getItem('gp_fs'))||15}catch(e){}
+function apply(){document.documentElement.style.setProperty('--base-size',fs+'px')}
+function changeFontSize(d){fs=Math.max(12,Math.min(22,fs+d));apply();try{localStorage.setItem('gp_fs',fs)}catch(e){}}
+function setLayout(m){document.body.classList.remove('two-col','one-col');document.body.classList.add(m);
+document.getElementById('btnTwoCol').classList.toggle('btn-active',m==='two-col');document.getElementById('btnOneCol').classList.toggle('btn-active',m==='one-col');
+try{localStorage.setItem('gp_layout',m)}catch(e){}}
+apply();try{const l=localStorage.getItem('gp_layout');if(l)setLayout(l)}catch(e){}
+</script>
+</body></html>
